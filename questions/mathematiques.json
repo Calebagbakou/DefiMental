@@ -1,0 +1,98 @@
+{
+ "categorie": "mathematiques",
+ "questions": [
+  {
+   "id": "mathematiques-0001",
+   "categorie": "mathematiques",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "On lance deux dés équilibrés. Probabilité que la somme vaille 7 ?",
+   "options": [
+    "7/36",
+    "1/12",
+    "1/6",
+    "5/36",
+    "1/9"
+   ],
+   "bonne_reponse": 2,
+   "explication": "6 couples sur 36 donnent 7 : 6/36 = 1/6."
+  },
+  {
+   "id": "mathematiques-0002",
+   "categorie": "mathematiques",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quel est le déterminant de la matrice [[2, 3], [1, 4]] ?",
+   "options": [
+    "−5",
+    "6",
+    "8",
+    "5",
+    "11"
+   ],
+   "bonne_reponse": 3,
+   "explication": "ad − bc = 2 × 4 − 3 × 1 = 5."
+  },
+  {
+   "id": "mathematiques-0003",
+   "categorie": "mathematiques",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "situation",
+   "enonce": "Dans un groupe de 3 personnes, quelle est la probabilité qu’au moins deux soient nées le même jour de la semaine (jours équiprobables) ?",
+   "options": [
+    "1/49",
+    "3/7",
+    "18/49",
+    "19/49",
+    "1/7"
+   ],
+   "bonne_reponse": 3,
+   "explication": "1 − (7×6×5)/7³ = 1 − 210/343 = 133/343 = 19/49."
+  },
+  {
+   "id": "mathematiques-0004",
+   "categorie": "mathematiques",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Si « p ⇒ q » est vraie et que q est fausse, que dire de p ?",
+   "options": [
+    "p dépend de q",
+    "p ⇒ q est fausse",
+    "On ne peut rien conclure",
+    "p est fausse",
+    "p est vraie"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Contraposée : non q ⇒ non p (modus tollens)."
+  },
+  {
+   "id": "mathematiques-0005",
+   "categorie": "mathematiques",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Combien vaut 15 % de 80 ?",
+   "options": [
+    "8",
+    "14",
+    "10",
+    "12",
+    "15"
+   ],
+   "bonne_reponse": 3,
+   "explication": "0,15 × 80 = 12."
+  },
+  {
+   "id": "mathematiques-gen-001",
+   "categorie": "mathematiques",
+   "sous_theme": "calcul-et-algebre",
+   "niveau": "intermediaire",
+   "type": "generateur",
+   "generateur": "math"
+  }
+ ]
+}

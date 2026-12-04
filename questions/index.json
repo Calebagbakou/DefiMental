@@ -1,0 +1,94 @@
+{
+ "version": 2,
+ "categories": [
+  {
+   "id": "intelligence-artificielle",
+   "nom": "Intelligence artificielle",
+   "description": "Concepts, histoire, recherche, éthique",
+   "fichiers": [
+    "intelligence-artificielle.json"
+   ]
+  },
+  {
+   "id": "machine-learning",
+   "nom": "Machine Learning",
+   "description": "Python, NumPy, Pandas, scikit-learn, évaluation",
+   "fichiers": [
+    "machine-learning.json"
+   ]
+  },
+  {
+   "id": "deep-learning",
+   "nom": "Deep Learning",
+   "description": "Réseaux de neurones, architectures",
+   "fichiers": [
+    "deep-learning.json"
+   ]
+  },
+  {
+   "id": "ia-generative",
+   "nom": "IA générative",
+   "description": "LLM, diffusion, prompts, outils",
+   "fichiers": [
+    "ia-generative.json"
+   ]
+  },
+  {
+   "id": "mathematiques",
+   "nom": "Mathématiques",
+   "description": "Équations, dérivées, suites, trigonométrie…",
+   "fichiers": [
+    "mathematiques.json"
+   ]
+  },
+  {
+   "id": "informatique-python",
+   "nom": "Informatique et Python",
+   "description": "Python, structures de données, SQL, complexité",
+   "fichiers": [
+    "informatique-python.json"
+   ]
+  },
+  {
+   "id": "algorithmique",
+   "nom": "Algorithmique et logique",
+   "description": "Tris, graphes, arbres, complexité",
+   "fichiers": [
+    "algorithmique.json"
+   ]
+  },
+  {
+   "id": "data-science",
+   "nom": "Data Science",
+   "description": "Statistiques, métriques, interprétation",
+   "fichiers": [
+    "data-science.json"
+   ]
+  },
+  {
+   "id": "culture-numerique",
+   "nom": "Culture scientifique et numérique",
+   "description": "Histoire, réseaux, technologies",
+   "fichiers": [
+    "culture-numerique.json"
+   ]
+  },
+  {
+   "id": "linux",
+   "nom": "Linux et terminal",
+   "description": "Commandes, permissions, processus, Bash",
+   "fichiers": [
+    "linux.json",
+    "linux-defis.json"
+   ]
+  },
+  {
+   "id": "cybersecurite",
+   "nom": "Cybersécurité",
+   "description": "Menaces, chiffrement, défense, web",
+   "fichiers": [
+    "cybersecurite.json"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "categorie": "data-science",
+ "questions": [
+  {
+   "id": "data-science-0001",
+   "categorie": "data-science",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Quelle mesure est la plus robuste aux valeurs extrêmes ?",
+   "options": [
+    "La somme",
+    "Le maximum",
+    "L’étendue",
+    "La moyenne",
+    "La médiane"
+   ],
+   "bonne_reponse": 4,
+   "explication": "La médiane dépend du rang, pas de la valeur des extrêmes."
+  },
+  {
+   "id": "data-science-0002",
+   "categorie": "data-science",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Quelle est la moyenne de 4, 6, 6, 8, 36 ?",
+   "options": [
+    "10",
+    "12",
+    "8",
+    "6",
+    "14"
+   ],
+   "bonne_reponse": 1,
+   "explication": "60 / 5 = 12. La médiane vaut 6 : la valeur 36 tire la moyenne vers le haut."
+  },
+  {
+   "id": "data-science-0003",
+   "categorie": "data-science",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Un modèle de dépistage (1 % de cas positifs) prédit toujours « sain » : exactitude 99 %. Que conclure ?",
+   "options": [
+    "L’exactitude est trompeuse : le rappel sur la classe rare est nul",
+    "Il suffit de doubler les données",
+    "Le modèle est excellent",
+    "Sa précision sur les malades est de 99 %",
+    "Son rappel vaut 99 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Avec des classes déséquilibrées, l’exactitude masque un rappel de 0 % sur la classe rare."
+  },
+  {
+   "id": "data-science-0004",
+   "categorie": "data-science",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Matrice de confusion : VP = 40, FP = 10, FN = 20, VN = 30. Quelle est la précision ?",
+   "options": [
+    "67 %",
+    "80 %",
+    "70 %",
+    "40 %",
+    "57 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Précision = VP / (VP + FP) = 40 / 50 = 80 %. Le rappel vaut 40 / 60 ≈ 67 %."
+  },
+  {
+   "id": "data-science-0005",
+   "categorie": "data-science",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Corrélation de 0,9 entre ventes de glaces et noyades. Quelle conclusion est correcte ?",
+   "options": [
+    "La corrélation prouve la causalité",
+    "Un facteur caché (la chaleur) explique probablement les deux",
+    "Les noyades font vendre des glaces",
+    "Les données sont forcément fausses",
+    "Les glaces causent les noyades"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Corrélation n’implique pas causalité : un facteur de confusion peut agir sur les deux variables."
+  }
+ ]
+}

@@ -1,0 +1,1128 @@
+{
+ "categorie": "ia-generative",
+ "questions": [
+  {
+   "id": "ia-generative-0001",
+   "categorie": "ia-generative",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quel est l’intérêt principal du RAG ?",
+   "options": [
+    "Réentraîner entièrement le modèle",
+    "Fournir au modèle des documents pertinents pour répondre avec des informations à jour",
+    "Augmenter la température",
+    "Compresser le modèle",
+    "Supprimer toutes les hallucinations"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le RAG récupère des passages et les place dans le prompt ; il réduit les hallucinations sans les éliminer."
+  },
+  {
+   "id": "ia-generative-0002",
+   "categorie": "ia-generative",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Une température proche de 0 produit…",
+   "options": [
+    "davantage de tokens",
+    "des réponses plus longues",
+    "des réponses plus créatives",
+    "des réponses plus déterministes",
+    "un modèle plus petit"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La température rééchelonne les probabilités : basse, le modèle choisit les tokens les plus probables."
+  },
+  {
+   "id": "ia-generative-def-0001",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "IA générative",
+   "definition": "Crée texte, images, audio ou code nouveaux"
+  },
+  {
+   "id": "ia-generative-def-0002",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "LLM",
+   "definition": "Grand modèle de langage"
+  },
+  {
+   "id": "ia-generative-def-0003",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GPT",
+   "definition": "Transformer génératif pré-entraîné"
+  },
+  {
+   "id": "ia-generative-def-0004",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Token",
+   "definition": "Unité de texte traitée par un modèle"
+  },
+  {
+   "id": "ia-generative-def-0005",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fenêtre de contexte",
+   "definition": "Quantité de texte qu’un modèle peut lire"
+  },
+  {
+   "id": "ia-generative-def-0006",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Prompt",
+   "definition": "Instruction donnée au modèle"
+  },
+  {
+   "id": "ia-generative-def-0007",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Prompt engineering",
+   "definition": "Art de formuler de bonnes instructions"
+  },
+  {
+   "id": "ia-generative-def-0008",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Few-shot",
+   "definition": "Quelques exemples donnés dans le prompt"
+  },
+  {
+   "id": "ia-generative-def-0009",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Zero-shot",
+   "definition": "Tâche sans exemple fourni"
+  },
+  {
+   "id": "ia-generative-def-0010",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Chain-of-thought",
+   "definition": "Raisonnement étape par étape"
+  },
+  {
+   "id": "ia-generative-def-0011",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Hallucination",
+   "definition": "Réponse plausible mais inventée"
+  },
+  {
+   "id": "ia-generative-def-0012",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Température",
+   "definition": "Contrôle le caractère aléatoire des réponses"
+  },
+  {
+   "id": "ia-generative-def-0013",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Top-p",
+   "definition": "Échantillonne parmi les tokens les plus probables"
+  },
+  {
+   "id": "ia-generative-def-0014",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "RAG",
+   "definition": "Génération augmentée par récupération de documents"
+  },
+  {
+   "id": "ia-generative-def-0015",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Base vectorielle",
+   "definition": "Stocke des embeddings pour la recherche sémantique"
+  },
+  {
+   "id": "ia-generative-def-0016",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "RLHF",
+   "definition": "Apprentissage par retour humain pour aligner"
+  },
+  {
+   "id": "ia-generative-def-0017",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Pré-entraînement",
+   "definition": "Apprentissage initial sur un énorme corpus"
+  },
+  {
+   "id": "ia-generative-def-0018",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Instruction tuning",
+   "definition": "Ajustement pour suivre les consignes"
+  },
+  {
+   "id": "ia-generative-def-0019",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "LoRA",
+   "definition": "Fine-tuning léger par matrices de faible rang"
+  },
+  {
+   "id": "ia-generative-def-0020",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Agent IA",
+   "definition": "LLM qui planifie et utilise des outils"
+  },
+  {
+   "id": "ia-generative-def-0021",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Function calling",
+   "definition": "Le modèle appelle des fonctions externes"
+  },
+  {
+   "id": "ia-generative-def-0022",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "MCP",
+   "definition": "Protocole reliant l’IA à des outils et données"
+  },
+  {
+   "id": "ia-generative-def-0023",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Diffusion",
+   "definition": "Génère une image en débruitant progressivement"
+  },
+  {
+   "id": "ia-generative-def-0024",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Stable Diffusion",
+   "definition": "Modèle d’images ouvert par diffusion"
+  },
+  {
+   "id": "ia-generative-def-0025",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Midjourney",
+   "definition": "Service d’images générées par prompt"
+  },
+  {
+   "id": "ia-generative-def-0026",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "DALL·E",
+   "definition": "Générateur d’images d’OpenAI"
+  },
+  {
+   "id": "ia-generative-def-0027",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Sora",
+   "definition": "Modèle de génération vidéo d’OpenAI"
+  },
+  {
+   "id": "ia-generative-def-0028",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Whisper",
+   "definition": "Modèle de transcription vocale d’OpenAI"
+  },
+  {
+   "id": "ia-generative-def-0029",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Claude",
+   "definition": "Assistant IA développé par Anthropic"
+  },
+  {
+   "id": "ia-generative-def-0030",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "ChatGPT",
+   "definition": "Assistant conversationnel d’OpenAI"
+  },
+  {
+   "id": "ia-generative-def-0031",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Gemini",
+   "definition": "Famille de modèles de Google"
+  },
+  {
+   "id": "ia-generative-def-0032",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Llama",
+   "definition": "Famille de modèles ouverts de Meta"
+  },
+  {
+   "id": "ia-generative-def-0033",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Mistral",
+   "definition": "Start-up française de LLM"
+  },
+  {
+   "id": "ia-generative-def-0034",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Multimodal",
+   "definition": "Traite texte, image et audio ensemble"
+  },
+  {
+   "id": "ia-generative-def-0035",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Text-to-image",
+   "definition": "Crée une image à partir d’un texte"
+  },
+  {
+   "id": "ia-generative-def-0036",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Deepfake",
+   "definition": "Contenu synthétique imitant une personne réelle"
+  },
+  {
+   "id": "ia-generative-def-0037",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Filigrane",
+   "definition": "Marque invisible signalant un contenu généré"
+  },
+  {
+   "id": "ia-generative-def-0038",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Jailbreak",
+   "definition": "Contourner les garde-fous d’un modèle"
+  },
+  {
+   "id": "ia-generative-def-0039",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Prompt injection",
+   "definition": "Instruction cachée détournant le modèle"
+  },
+  {
+   "id": "ia-generative-def-0040",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Garde-fous",
+   "definition": "Règles limitant les sorties dangereuses"
+  },
+  {
+   "id": "ia-generative-def-0041",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Mixture of Experts",
+   "definition": "N’active que certains sous-réseaux"
+  },
+  {
+   "id": "ia-generative-def-0042",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Loi d’échelle",
+   "definition": "Performance croissant avec taille, données et calcul"
+  },
+  {
+   "id": "ia-generative-def-0043",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Open weights",
+   "definition": "Poids du modèle publiés"
+  },
+  {
+   "id": "ia-generative-def-0044",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Inférence",
+   "definition": "Utilisation d’un modèle entraîné pour répondre"
+  },
+  {
+   "id": "ia-generative-def-0045",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Latence",
+   "definition": "Délai avant la réponse du modèle"
+  },
+  {
+   "id": "ia-generative-def-0046",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Tokenisation",
+   "definition": "Découpage du texte en tokens"
+  },
+  {
+   "id": "ia-generative-def-0047",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Copilot",
+   "definition": "Assistant IA intégré à un outil de travail"
+  },
+  {
+   "id": "ia-generative-def-0048",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Prédiction du prochain token",
+   "definition": "Tâche d’entraînement des LLM"
+  },
+  {
+   "id": "ia-generative-def-0049",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Attention Is All You Need",
+   "definition": "Article de 2017 présentant le Transformer"
+  },
+  {
+   "id": "ia-generative-def-0050",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Style transfer",
+   "definition": "Applique le style d’une image à une autre"
+  },
+  {
+   "id": "ia-generative-def-0051",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Inpainting",
+   "definition": "Remplit une zone manquante d’une image"
+  },
+  {
+   "id": "ia-generative-def-0052",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Données synthétiques",
+   "definition": "Données créées artificiellement par IA"
+  },
+  {
+   "id": "ia-generative-def-0053",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Benchmark",
+   "definition": "Test standardisé comparant des modèles"
+  },
+  {
+   "id": "ia-generative-def-0054",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Droit d’auteur",
+   "definition": "Enjeu juridique des données d’entraînement"
+  },
+  {
+   "id": "ia-generative-def-0055",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Chunking",
+   "definition": "Découpe des documents en morceaux"
+  },
+  {
+   "id": "ia-generative-def-0056",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Similarité cosinus",
+   "definition": "Compare des embeddings par l’angle"
+  },
+  {
+   "id": "ia-generative-def-0057",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Reranking",
+   "definition": "Réordonne les résultats récupérés"
+  },
+  {
+   "id": "ia-generative-def-0058",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Prompt système",
+   "definition": "Instructions de base fixant le comportement"
+  },
+  {
+   "id": "ia-generative-def-0059",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Persona",
+   "definition": "Personnalité demandée au modèle"
+  },
+  {
+   "id": "ia-generative-def-0060",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Self-consistency",
+   "definition": "Vote entre plusieurs raisonnements"
+  },
+  {
+   "id": "ia-generative-def-0061",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Tree of Thoughts",
+   "definition": "Explore plusieurs pistes de raisonnement"
+  },
+  {
+   "id": "ia-generative-def-0062",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "ReAct",
+   "definition": "Alterne raisonnement et actions"
+  },
+  {
+   "id": "ia-generative-def-0063",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Réflexion",
+   "definition": "Le modèle critique et corrige sa réponse"
+  },
+  {
+   "id": "ia-generative-def-0064",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Sortie structurée",
+   "definition": "Réponse imposée en JSON ou schéma"
+  },
+  {
+   "id": "ia-generative-def-0065",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Streaming",
+   "definition": "Affiche la réponse token par token"
+  },
+  {
+   "id": "ia-generative-def-0066",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Beam search",
+   "definition": "Garde plusieurs séquences candidates"
+  },
+  {
+   "id": "ia-generative-def-0067",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Greedy decoding",
+   "definition": "Choisit toujours le token le plus probable"
+  },
+  {
+   "id": "ia-generative-def-0068",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Pénalité de répétition",
+   "definition": "Réduit les redites"
+  },
+  {
+   "id": "ia-generative-def-0069",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Stop sequence",
+   "definition": "Séquence arrêtant la génération"
+  },
+  {
+   "id": "ia-generative-def-0070",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Max tokens",
+   "definition": "Longueur maximale de la réponse"
+  },
+  {
+   "id": "ia-generative-def-0071",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "KV cache",
+   "definition": "Réutilise les calculs d’attention passés"
+  },
+  {
+   "id": "ia-generative-def-0072",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Quantification 4 bits",
+   "definition": "Compresse un LLM pour tourner en local"
+  },
+  {
+   "id": "ia-generative-def-0073",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Ollama",
+   "definition": "Outil pour exécuter des LLM en local"
+  },
+  {
+   "id": "ia-generative-def-0074",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GGUF",
+   "definition": "Format de modèles pour exécution locale"
+  },
+  {
+   "id": "ia-generative-def-0075",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "SFT",
+   "definition": "Fine-tuning supervisé sur exemples"
+  },
+  {
+   "id": "ia-generative-def-0076",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "DPO",
+   "definition": "Alignement direct sur préférences"
+  },
+  {
+   "id": "ia-generative-def-0077",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Constitutional AI",
+   "definition": "Alignement guidé par des principes écrits"
+  },
+  {
+   "id": "ia-generative-def-0078",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Reward model",
+   "definition": "Modèle notant la qualité des réponses"
+  },
+  {
+   "id": "ia-generative-def-0079",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Red teaming",
+   "definition": "Tests adverses pour trouver des failles"
+  },
+  {
+   "id": "ia-generative-def-0080",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Sycophance",
+   "definition": "Tendance à flatter l’utilisateur"
+  },
+  {
+   "id": "ia-generative-def-0081",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Modèle de fondation",
+   "definition": "Grand modèle adaptable à de nombreuses tâches"
+  },
+  {
+   "id": "ia-generative-def-0082",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "SLM",
+   "definition": "Petit modèle de langage"
+  },
+  {
+   "id": "ia-generative-def-0083",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Modèle de raisonnement",
+   "definition": "Réfléchit longuement avant de répondre"
+  },
+  {
+   "id": "ia-generative-def-0084",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "ControlNet",
+   "definition": "Guide la diffusion par pose ou contours"
+  },
+  {
+   "id": "ia-generative-def-0085",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Upscaling",
+   "definition": "Augmente la résolution d’une image"
+  },
+  {
+   "id": "ia-generative-def-0086",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Text-to-speech",
+   "definition": "Synthèse vocale à partir de texte"
+  },
+  {
+   "id": "ia-generative-def-0087",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Clonage vocal",
+   "definition": "Reproduit la voix d’une personne"
+  },
+  {
+   "id": "ia-generative-def-0088",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Text-to-video",
+   "definition": "Crée une vidéo à partir d’un texte"
+  },
+  {
+   "id": "ia-generative-def-0089",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Génération de code",
+   "definition": "Écrit des programmes à partir d’instructions"
+  },
+  {
+   "id": "ia-generative-def-0090",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Vibe coding",
+   "definition": "Programmer en décrivant ce qu’on veut à l’IA"
+  },
+  {
+   "id": "ia-generative-def-0091",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Agent de code",
+   "definition": "IA qui écrit, lance et corrige du code"
+  },
+  {
+   "id": "ia-generative-def-0092",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Workflow agentique",
+   "definition": "Chaîne d’étapes pilotée par un LLM"
+  },
+  {
+   "id": "ia-generative-def-0093",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Mémoire d’agent",
+   "definition": "Informations conservées entre sessions"
+  },
+  {
+   "id": "ia-generative-def-0094",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Perplexité",
+   "definition": "Mesure de surprise d’un modèle sur un texte"
+  },
+  {
+   "id": "ia-generative-def-0095",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Contamination",
+   "definition": "Benchmark présent dans les données d’entraînement"
+  },
+  {
+   "id": "ia-generative-def-0096",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Carte de modèle",
+   "definition": "Documentation d’un modèle et de ses limites"
+  },
+  {
+   "id": "ia-generative-def-0097",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "C2PA",
+   "definition": "Standard d’authenticité des contenus"
+  },
+  {
+   "id": "ia-generative-def-0098",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Frugalité",
+   "definition": "Réduire l’empreinte énergétique de l’IA"
+  },
+  {
+   "id": "ia-generative-def-0099",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "A2A",
+   "definition": "Protocole de communication entre agents IA"
+  },
+  {
+   "id": "ia-generative-def-0100",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GPAI",
+   "definition": "IA à usage général (terme de l’AI Act)"
+  },
+  {
+   "id": "ia-generative-def-0101",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Slop IA",
+   "definition": "Contenu généré en masse de faible qualité"
+  },
+  {
+   "id": "ia-generative-def-0102",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Tool calling",
+   "definition": "Le modèle choisit et appelle des outils"
+  },
+  {
+   "id": "ia-generative-def-0103",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Computer use",
+   "definition": "L’IA contrôle un ordinateur comme un humain"
+  },
+  {
+   "id": "ia-generative-def-0104",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "LLM-as-judge",
+   "definition": "Un LLM évalue la qualité d’autres sorties"
+  },
+  {
+   "id": "ia-generative-def-0105",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Autorégressif",
+   "definition": "Génère un élément à la fois selon les précédents"
+  },
+  {
+   "id": "ia-generative-def-0106",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Chat template",
+   "definition": "Format structuré des tours de conversation"
+  },
+  {
+   "id": "ia-generative-def-0107",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Contexte",
+   "definition": "Informations fournies au modèle pour répondre"
+  },
+  {
+   "id": "ia-generative-def-0108",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Ancrage (grounding)",
+   "definition": "Appuyer les réponses sur des sources vérifiables"
+  },
+  {
+   "id": "ia-generative-def-0109",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Citations",
+   "definition": "Références aux sources utilisées dans la réponse"
+  },
+  {
+   "id": "ia-generative-def-0110",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Mémoire longue",
+   "definition": "Stockage persistant de préférences et de faits"
+  },
+  {
+   "id": "ia-generative-def-0111",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Orchestrateur",
+   "definition": "Coordonne plusieurs agents ou outils"
+  },
+  {
+   "id": "ia-generative-def-0112",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Sous-agent",
+   "definition": "Agent délégué pour une tâche précise"
+  },
+  {
+   "id": "ia-generative-def-0113",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Human-in-the-loop",
+   "definition": "Validation humaine avant action sensible"
+  },
+  {
+   "id": "ia-generative-def-0114",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Prompt caching",
+   "definition": "Réutilise un préfixe de prompt déjà traité"
+  },
+  {
+   "id": "ia-generative-def-0115",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Batch API",
+   "definition": "Traitement asynchrone de nombreuses requêtes"
+  },
+  {
+   "id": "ia-generative-def-0116",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Embedding multimodal",
+   "definition": "Vecteur commun pour texte et images"
+  },
+  {
+   "id": "ia-generative-def-0117",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Évaluation humaine",
+   "definition": "Notation de sorties par des annotateurs"
+  },
+  {
+   "id": "ia-generative-def-0118",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Arena",
+   "definition": "Comparaison de modèles par votes humains en duel"
+  },
+  {
+   "id": "ia-generative-def-0119",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Assistant vocal temps réel",
+   "definition": "Dialogue oral à faible latence"
+  },
+  {
+   "id": "ia-generative-def-0120",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Renforcement du modèle",
+   "definition": "Optimise le modèle selon une récompense"
+  },
+  {
+   "id": "ia-generative-def-0121",
+   "categorie": "ia-generative",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Mix de données",
+   "definition": "Choix des corpus d’entraînement"
+  }
+ ]
+}

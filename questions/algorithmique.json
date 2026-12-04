@@ -1,0 +1,107 @@
+{
+ "categorie": "algorithmique",
+ "questions": [
+  {
+   "id": "algorithmique-0001",
+   "categorie": "algorithmique",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Quelle recherche exige un tableau trié et divise l’intervalle par 2 à chaque étape ?",
+   "options": [
+    "Le tri à bulles",
+    "La recherche linéaire",
+    "Le parcours en largeur",
+    "La recherche dichotomique",
+    "La recherche par hachage"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Chaque comparaison élimine la moitié des éléments : O(log n)."
+  },
+  {
+   "id": "algorithmique-0002",
+   "categorie": "algorithmique",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Combien de comparaisons au maximum pour une recherche dichotomique dans 1000 éléments triés ?",
+   "options": [
+    "500",
+    "100",
+    "1000",
+    "32",
+    "Environ 10"
+   ],
+   "bonne_reponse": 4,
+   "explication": "log₂(1000) ≈ 9,97, soit environ 10 comparaisons."
+  },
+  {
+   "id": "algorithmique-0003",
+   "categorie": "algorithmique",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quelle structure de données un parcours en largeur (BFS) utilise-t-il ?",
+   "options": [
+    "Un arbre AVL",
+    "Une table de hachage",
+    "Une pile",
+    "Un tas max",
+    "Une file"
+   ],
+   "bonne_reponse": 4,
+   "explication": "BFS explore par niveaux (premier arrivé, premier servi). Le DFS utilise une pile."
+  },
+  {
+   "id": "algorithmique-0004",
+   "categorie": "algorithmique",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "comparaison",
+   "enonce": "Lequel de ces tris est en O(n log n) même dans le pire des cas ?",
+   "options": [
+    "Le tri par insertion",
+    "Le tri fusion",
+    "Le tri par sélection",
+    "Le tri rapide (quicksort)",
+    "Le tri à bulles"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le tri fusion garantit O(n log n) ; quicksort peut atteindre O(n²)."
+  },
+  {
+   "id": "algorithmique-0005",
+   "categorie": "algorithmique",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "situation",
+   "enonce": "Dans un arbre binaire de recherche, quel parcours donne les valeurs triées ?",
+   "options": [
+    "Préfixe",
+    "Postfixe",
+    "Par niveaux",
+    "Infixe (gauche, racine, droite)",
+    "Aléatoire"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Dans un ABR, gauche < racine < droite : le parcours infixe visite donc les valeurs dans l’ordre croissant."
+  },
+  {
+   "id": "algorithmique-0006",
+   "categorie": "algorithmique",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Combien de comparaisons faut-il pour trouver le maximum d’une liste de n nombres ?",
+   "options": [
+    "n²",
+    "n − 1",
+    "n",
+    "n/2",
+    "log n"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Chaque élément sauf le premier est comparé une fois au maximum courant."
+  }
+ ]
+}

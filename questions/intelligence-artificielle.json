@@ -1,0 +1,1083 @@
+{
+ "categorie": "intelligence-artificielle",
+ "questions": [
+  {
+   "id": "intelligence-artificielle-0001",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Dans un jeu à deux joueurs, l’élagage alpha-bêta sert à…",
+   "options": [
+    "augmenter la profondeur automatiquement",
+    "changer le résultat de minimax",
+    "remplacer la fonction d’évaluation",
+    "ignorer des branches sans changer le résultat de minimax",
+    "apprendre l’heuristique"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Il coupe les branches qui ne peuvent pas influencer la décision finale."
+  },
+  {
+   "id": "intelligence-artificielle-0002",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "A* trouve un chemin optimal si son heuristique est…",
+   "options": [
+    "négative",
+    "indépendante du but",
+    "admissible (ne surestime jamais le coût)",
+    "toujours supérieure au coût réel",
+    "aléatoire"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Avec h = 0, A* se réduit à l’algorithme de Dijkstra."
+  },
+  {
+   "id": "intelligence-artificielle-def-0001",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "IA",
+   "definition": "Simuler l’intelligence humaine par machine"
+  },
+  {
+   "id": "intelligence-artificielle-def-0002",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Test de Turing",
+   "definition": "Évalue si une machine paraît humaine"
+  },
+  {
+   "id": "intelligence-artificielle-def-0003",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Agent intelligent",
+   "definition": "Entité qui perçoit et agit sur son environnement"
+  },
+  {
+   "id": "intelligence-artificielle-def-0004",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "IA faible",
+   "definition": "IA spécialisée dans une seule tâche"
+  },
+  {
+   "id": "intelligence-artificielle-def-0005",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "IA forte",
+   "definition": "IA hypothétique de niveau humain général"
+  },
+  {
+   "id": "intelligence-artificielle-def-0006",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "AGI",
+   "definition": "Intelligence artificielle générale"
+  },
+  {
+   "id": "intelligence-artificielle-def-0007",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Système expert",
+   "definition": "IA basée sur les règles d’un expert"
+  },
+  {
+   "id": "intelligence-artificielle-def-0008",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Heuristique",
+   "definition": "Règle empirique pour guider une recherche"
+  },
+  {
+   "id": "intelligence-artificielle-def-0009",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "A*",
+   "definition": "Recherche de chemin guidée par une heuristique"
+  },
+  {
+   "id": "intelligence-artificielle-def-0010",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "BFS",
+   "definition": "Parcours en largeur d’un graphe"
+  },
+  {
+   "id": "intelligence-artificielle-def-0011",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "DFS",
+   "definition": "Parcours en profondeur d’un graphe"
+  },
+  {
+   "id": "intelligence-artificielle-def-0012",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Minimax",
+   "definition": "Décision pour jeux à deux joueurs"
+  },
+  {
+   "id": "intelligence-artificielle-def-0013",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Élagage alpha-bêta",
+   "definition": "Optimise minimax en coupant des branches"
+  },
+  {
+   "id": "intelligence-artificielle-def-0014",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Logique floue",
+   "definition": "Degrés de vérité entre 0 et 1"
+  },
+  {
+   "id": "intelligence-artificielle-def-0015",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Ontologie",
+   "definition": "Représentation formelle de concepts et relations"
+  },
+  {
+   "id": "intelligence-artificielle-def-0016",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Vision par ordinateur",
+   "definition": "IA qui interprète images et vidéos"
+  },
+  {
+   "id": "intelligence-artificielle-def-0017",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "TAL",
+   "definition": "Traitement automatique du langage"
+  },
+  {
+   "id": "intelligence-artificielle-def-0018",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Robotique",
+   "definition": "Machines qui agissent physiquement"
+  },
+  {
+   "id": "intelligence-artificielle-def-0019",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Chatbot",
+   "definition": "Programme qui dialogue avec l’humain"
+  },
+  {
+   "id": "intelligence-artificielle-def-0020",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Biais algorithmique",
+   "definition": "Résultats injustes dus aux données ou au modèle"
+  },
+  {
+   "id": "intelligence-artificielle-def-0021",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Explicabilité",
+   "definition": "Capacité à justifier les décisions d’une IA"
+  },
+  {
+   "id": "intelligence-artificielle-def-0022",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "AI Act",
+   "definition": "Règlement européen sur l’IA"
+  },
+  {
+   "id": "intelligence-artificielle-def-0023",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Singularité",
+   "definition": "Moment hypothétique où l’IA dépasse l’humain"
+  },
+  {
+   "id": "intelligence-artificielle-def-0024",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Deep Blue",
+   "definition": "Ordinateur d’IBM battant Kasparov"
+  },
+  {
+   "id": "intelligence-artificielle-def-0025",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "AlphaGo",
+   "definition": "IA de DeepMind championne de Go"
+  },
+  {
+   "id": "intelligence-artificielle-def-0026",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Alan Turing",
+   "definition": "Pionnier de l’informatique et du test d’imitation"
+  },
+  {
+   "id": "intelligence-artificielle-def-0027",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "John McCarthy",
+   "definition": "A inventé le terme « intelligence artificielle »"
+  },
+  {
+   "id": "intelligence-artificielle-def-0028",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Dartmouth 1956",
+   "definition": "Conférence fondatrice de l’IA"
+  },
+  {
+   "id": "intelligence-artificielle-def-0029",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Hiver de l’IA",
+   "definition": "Période de baisse des financements"
+  },
+  {
+   "id": "intelligence-artificielle-def-0030",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Base de connaissances",
+   "definition": "Faits utilisés par un système expert"
+  },
+  {
+   "id": "intelligence-artificielle-def-0031",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Chaînage avant",
+   "definition": "Raisonnement des faits vers les conclusions"
+  },
+  {
+   "id": "intelligence-artificielle-def-0032",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Chaînage arrière",
+   "definition": "Raisonnement partant du but à prouver"
+  },
+  {
+   "id": "intelligence-artificielle-def-0033",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Satisfaction de contraintes",
+   "definition": "Trouver des valeurs respectant des règles"
+  },
+  {
+   "id": "intelligence-artificielle-def-0034",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Algorithme génétique",
+   "definition": "Optimisation inspirée de l’évolution"
+  },
+  {
+   "id": "intelligence-artificielle-def-0035",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Essaim de particules",
+   "definition": "Optimisation inspirée des vols d’oiseaux"
+  },
+  {
+   "id": "intelligence-artificielle-def-0036",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Recuit simulé",
+   "definition": "Optimisation inspirée du refroidissement des métaux"
+  },
+  {
+   "id": "intelligence-artificielle-def-0037",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Planification",
+   "definition": "Choisir des actions pour atteindre un but"
+  },
+  {
+   "id": "intelligence-artificielle-def-0038",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Reconnaissance vocale",
+   "definition": "Convertit la parole en texte"
+  },
+  {
+   "id": "intelligence-artificielle-def-0039",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Moteur de recommandation",
+   "definition": "Suggère des contenus selon les goûts"
+  },
+  {
+   "id": "intelligence-artificielle-def-0040",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Véhicule autonome",
+   "definition": "Voiture conduite par IA"
+  },
+  {
+   "id": "intelligence-artificielle-def-0041",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Jumeau numérique",
+   "definition": "Réplique virtuelle d’un objet réel"
+  },
+  {
+   "id": "intelligence-artificielle-def-0042",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Data mining",
+   "definition": "Extraction de motifs dans de grandes données"
+  },
+  {
+   "id": "intelligence-artificielle-def-0043",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Big Data",
+   "definition": "Volumes de données massifs et variés"
+  },
+  {
+   "id": "intelligence-artificielle-def-0044",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Graphe de connaissances",
+   "definition": "Réseau d’entités reliées par des relations"
+  },
+  {
+   "id": "intelligence-artificielle-def-0045",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Éthique de l’IA",
+   "definition": "Réflexion sur les usages responsables"
+  },
+  {
+   "id": "intelligence-artificielle-def-0046",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Alignement",
+   "definition": "Faire respecter à l’IA les valeurs humaines"
+  },
+  {
+   "id": "intelligence-artificielle-def-0047",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Robustesse",
+   "definition": "Résistance d’un modèle aux perturbations"
+  },
+  {
+   "id": "intelligence-artificielle-def-0048",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Attaque adversariale",
+   "definition": "Entrée modifiée pour tromper un modèle"
+  },
+  {
+   "id": "intelligence-artificielle-def-0049",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Edge AI",
+   "definition": "IA exécutée sur l’appareil local"
+  },
+  {
+   "id": "intelligence-artificielle-def-0050",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Neuro-symbolique",
+   "definition": "Combine réseaux de neurones et logique"
+  },
+  {
+   "id": "intelligence-artificielle-def-0051",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "CAPTCHA",
+   "definition": "Test distinguant humain et machine"
+  },
+  {
+   "id": "intelligence-artificielle-def-0052",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Reconnaissance faciale",
+   "definition": "Identifie une personne par son visage"
+  },
+  {
+   "id": "intelligence-artificielle-def-0053",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fouille de texte",
+   "definition": "Extrait de l’information de textes"
+  },
+  {
+   "id": "intelligence-artificielle-def-0054",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Systèmes multi-agents",
+   "definition": "Plusieurs agents qui coopèrent ou rivalisent"
+  },
+  {
+   "id": "intelligence-artificielle-def-0055",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Recherche opérationnelle",
+   "definition": "Optimise des décisions sous contraintes"
+  },
+  {
+   "id": "intelligence-artificielle-def-0056",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Coût uniforme",
+   "definition": "Recherche développant le chemin le moins cher"
+  },
+  {
+   "id": "intelligence-artificielle-def-0057",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Greedy",
+   "definition": "Choisit le meilleur voisin immédiat"
+  },
+  {
+   "id": "intelligence-artificielle-def-0058",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Escalade",
+   "definition": "Recherche locale montant vers de meilleures solutions"
+  },
+  {
+   "id": "intelligence-artificielle-def-0059",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Optimum local",
+   "definition": "Solution meilleure que ses voisines seulement"
+  },
+  {
+   "id": "intelligence-artificielle-def-0060",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Espace d’états",
+   "definition": "Ensemble des configurations possibles d’un problème"
+  },
+  {
+   "id": "intelligence-artificielle-def-0061",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fonction objectif",
+   "definition": "Quantité à maximiser ou minimiser"
+  },
+  {
+   "id": "intelligence-artificielle-def-0062",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Réseau bayésien",
+   "definition": "Graphe probabiliste de dépendances"
+  },
+  {
+   "id": "intelligence-artificielle-def-0063",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Chaîne de Markov",
+   "definition": "Processus où le futur dépend du présent seul"
+  },
+  {
+   "id": "intelligence-artificielle-def-0064",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "MDP",
+   "definition": "Modèle de décision markovien"
+  },
+  {
+   "id": "intelligence-artificielle-def-0065",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Raisonnement par cas",
+   "definition": "Résout un problème via des cas passés similaires"
+  },
+  {
+   "id": "intelligence-artificielle-def-0066",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Logique des prédicats",
+   "definition": "Logique avec quantificateurs et relations"
+  },
+  {
+   "id": "intelligence-artificielle-def-0067",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Prolog",
+   "definition": "Langage de programmation logique"
+  },
+  {
+   "id": "intelligence-artificielle-def-0068",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "LISP",
+   "definition": "Langage historique de l’IA"
+  },
+  {
+   "id": "intelligence-artificielle-def-0069",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Perceptron de Rosenblatt",
+   "definition": "Premier modèle de neurone apprenant (1958)"
+  },
+  {
+   "id": "intelligence-artificielle-def-0070",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "ELIZA",
+   "definition": "Premier chatbot, simulant un psychothérapeute"
+  },
+  {
+   "id": "intelligence-artificielle-def-0071",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Watson",
+   "definition": "IA d’IBM gagnante à Jeopardy"
+  },
+  {
+   "id": "intelligence-artificielle-def-0072",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Siri",
+   "definition": "Assistant vocal d’Apple"
+  },
+  {
+   "id": "intelligence-artificielle-def-0073",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Alexa",
+   "definition": "Assistant vocal d’Amazon"
+  },
+  {
+   "id": "intelligence-artificielle-def-0074",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "AlphaFold",
+   "definition": "IA prédisant la structure des protéines"
+  },
+  {
+   "id": "intelligence-artificielle-def-0075",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "OpenAI",
+   "definition": "Laboratoire créateur de ChatGPT"
+  },
+  {
+   "id": "intelligence-artificielle-def-0076",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "DeepMind",
+   "definition": "Laboratoire d’IA racheté par Google"
+  },
+  {
+   "id": "intelligence-artificielle-def-0077",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Anthropic",
+   "definition": "Entreprise créatrice de Claude"
+  },
+  {
+   "id": "intelligence-artificielle-def-0078",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Turing complet",
+   "definition": "Capable de calculer tout ce qui est calculable"
+  },
+  {
+   "id": "intelligence-artificielle-def-0079",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Problème NP-difficile",
+   "definition": "Sans algorithme rapide connu"
+  },
+  {
+   "id": "intelligence-artificielle-def-0080",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Intelligence collective",
+   "definition": "Résultat de nombreux agents simples"
+  },
+  {
+   "id": "intelligence-artificielle-def-0081",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fourmis (ACO)",
+   "definition": "Optimisation inspirée des pistes de phéromones"
+  },
+  {
+   "id": "intelligence-artificielle-def-0082",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Test de Winograd",
+   "definition": "Évalue la compréhension de pronoms ambigus"
+  },
+  {
+   "id": "intelligence-artificielle-def-0083",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Chambre chinoise",
+   "definition": "Argument de Searle contre l’IA forte"
+  },
+  {
+   "id": "intelligence-artificielle-def-0084",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Problème du cadre",
+   "definition": "Difficulté à représenter ce qui ne change pas"
+  },
+  {
+   "id": "intelligence-artificielle-def-0085",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Apprentissage automatique",
+   "definition": "Sous-domaine où la machine apprend des données"
+  },
+  {
+   "id": "intelligence-artificielle-def-0086",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Reconnaissance de formes",
+   "definition": "Identifier des régularités dans des données"
+  },
+  {
+   "id": "intelligence-artificielle-def-0087",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "OCR",
+   "definition": "Reconnaissance optique de caractères"
+  },
+  {
+   "id": "intelligence-artificielle-def-0088",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Analyse de sentiment",
+   "definition": "Détecte l’opinion exprimée dans un texte"
+  },
+  {
+   "id": "intelligence-artificielle-def-0089",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Traduction automatique",
+   "definition": "Traduit un texte d’une langue à l’autre"
+  },
+  {
+   "id": "intelligence-artificielle-def-0090",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Filtre anti-spam",
+   "definition": "Classe les courriels indésirables"
+  },
+  {
+   "id": "intelligence-artificielle-def-0091",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "IA embarquée",
+   "definition": "Modèle intégré dans un objet"
+  },
+  {
+   "id": "intelligence-artificielle-def-0092",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Souveraineté numérique",
+   "definition": "Maîtrise de ses données et technologies"
+  },
+  {
+   "id": "intelligence-artificielle-def-0093",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "RGPD",
+   "definition": "Règlement européen sur les données personnelles"
+  },
+  {
+   "id": "intelligence-artificielle-def-0094",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Transparence",
+   "definition": "Informer sur l’usage et le fonctionnement d’une IA"
+  },
+  {
+   "id": "intelligence-artificielle-def-0095",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Agent réactif",
+   "definition": "Agit selon la perception actuelle seulement"
+  },
+  {
+   "id": "intelligence-artificielle-def-0096",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Agent à base d’utilité",
+   "definition": "Choisit l’action maximisant un gain espéré"
+  },
+  {
+   "id": "intelligence-artificielle-def-0097",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Rationalité",
+   "definition": "Agir pour maximiser le résultat attendu"
+  },
+  {
+   "id": "intelligence-artificielle-def-0098",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Environnement observable",
+   "definition": "L’agent perçoit l’état complet du problème"
+  },
+  {
+   "id": "intelligence-artificielle-def-0099",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Arbre de recherche",
+   "definition": "Représente les chemins possibles d’un problème"
+  },
+  {
+   "id": "intelligence-artificielle-def-0100",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Approfondissement itératif",
+   "definition": "Combine DFS et BFS par paliers croissants"
+  },
+  {
+   "id": "intelligence-artificielle-def-0101",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fonction d’évaluation",
+   "definition": "Estime la valeur d’une position de jeu"
+  },
+  {
+   "id": "intelligence-artificielle-def-0102",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Monte-Carlo Tree Search",
+   "definition": "Recherche par simulations aléatoires de parties"
+  },
+  {
+   "id": "intelligence-artificielle-def-0103",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Retour sur trace",
+   "definition": "Revient en arrière quand un choix échoue"
+  },
+  {
+   "id": "intelligence-artificielle-def-0104",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Représentation des connaissances",
+   "definition": "Encoder des faits pour qu’une machine raisonne"
+  },
+  {
+   "id": "intelligence-artificielle-def-0105",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Réseau sémantique",
+   "definition": "Graphe de concepts reliés par des relations"
+  },
+  {
+   "id": "intelligence-artificielle-def-0106",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Moteur d’inférence",
+   "definition": "Applique des règles aux faits connus"
+  },
+  {
+   "id": "intelligence-artificielle-def-0107",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Modus ponens",
+   "definition": "Si A implique B et A est vrai, alors B"
+  },
+  {
+   "id": "intelligence-artificielle-def-0108",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Incertitude",
+   "definition": "Absence de certitude sur l’état du monde"
+  },
+  {
+   "id": "intelligence-artificielle-def-0109",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Théorie des jeux",
+   "definition": "Étudie les décisions entre acteurs en interaction"
+  },
+  {
+   "id": "intelligence-artificielle-def-0110",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Équilibre de Nash",
+   "definition": "Aucun joueur n’a intérêt à changer seul de stratégie"
+  },
+  {
+   "id": "intelligence-artificielle-def-0111",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Apprentissage symbolique",
+   "definition": "Apprend des règles explicites"
+  },
+  {
+   "id": "intelligence-artificielle-def-0112",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "IA conversationnelle",
+   "definition": "Systèmes dialoguant en langage naturel"
+  },
+  {
+   "id": "intelligence-artificielle-def-0113",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "IA de confiance",
+   "definition": "IA licite, éthique et robuste"
+  },
+  {
+   "id": "intelligence-artificielle-def-0114",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Risque inacceptable",
+   "definition": "Catégorie d’IA interdite par l’AI Act"
+  },
+  {
+   "id": "intelligence-artificielle-def-0115",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Notation sociale",
+   "definition": "Évaluation des citoyens interdite en Europe"
+  },
+  {
+   "id": "intelligence-artificielle-def-0116",
+   "categorie": "intelligence-artificielle",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Droit à l’explication",
+   "definition": "Pouvoir comprendre une décision automatisée"
+  }
+ ]
+}

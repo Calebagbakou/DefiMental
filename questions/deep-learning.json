@@ -1,0 +1,1164 @@
+{
+ "categorie": "deep-learning",
+ "questions": [
+  {
+   "id": "deep-learning-0001",
+   "categorie": "deep-learning",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Pourquoi préfère-t-on ReLU à la sigmoïde dans les couches cachées profondes ?",
+   "options": [
+    "Elle empêche tout surapprentissage",
+    "Elle normalise les données",
+    "Elle limite la disparition du gradient et est peu coûteuse",
+    "Elle supprime le besoin d’optimiseur",
+    "Sa sortie est toujours entre 0 et 1"
+   ],
+   "bonne_reponse": 2,
+   "explication": "ReLU a un gradient de 1 pour les valeurs positives, alors que celui de la sigmoïde s’écrase."
+  },
+  {
+   "id": "deep-learning-0002",
+   "categorie": "deep-learning",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "situation",
+   "enonce": "Une image 28×28 (784 pixels) entre dans une couche dense de 100 neurones. Combien de paramètres (biais inclus) ?",
+   "options": [
+    "78 400",
+    "784",
+    "7 850",
+    "100",
+    "78 500"
+   ],
+   "bonne_reponse": 4,
+   "explication": "784 × 100 poids + 100 biais = 78 500."
+  },
+  {
+   "id": "deep-learning-def-0001",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Neurone artificiel",
+   "definition": "Somme pondérée suivie d’une activation"
+  },
+  {
+   "id": "deep-learning-def-0002",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Perceptron",
+   "definition": "Plus simple réseau à un neurone"
+  },
+  {
+   "id": "deep-learning-def-0003",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "MLP",
+   "definition": "Réseau multicouche entièrement connecté"
+  },
+  {
+   "id": "deep-learning-def-0004",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fonction d’activation",
+   "definition": "Introduit la non-linéarité"
+  },
+  {
+   "id": "deep-learning-def-0005",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "ReLU",
+   "definition": "Renvoie max(0, x)"
+  },
+  {
+   "id": "deep-learning-def-0006",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Sigmoïde",
+   "definition": "Écrase les valeurs entre 0 et 1"
+  },
+  {
+   "id": "deep-learning-def-0007",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Tanh",
+   "definition": "Activation de sortie entre -1 et 1"
+  },
+  {
+   "id": "deep-learning-def-0008",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Softmax",
+   "definition": "Convertit des scores en probabilités sommant à 1"
+  },
+  {
+   "id": "deep-learning-def-0009",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Rétropropagation",
+   "definition": "Calcule les gradients couche par couche"
+  },
+  {
+   "id": "deep-learning-def-0010",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fonction de perte",
+   "definition": "Mesure l’erreur à minimiser"
+  },
+  {
+   "id": "deep-learning-def-0011",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Entropie croisée",
+   "definition": "Perte classique en classification"
+  },
+  {
+   "id": "deep-learning-def-0012",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Epoch",
+   "definition": "Un passage complet sur les données"
+  },
+  {
+   "id": "deep-learning-def-0013",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Batch",
+   "definition": "Sous-ensemble de données par mise à jour"
+  },
+  {
+   "id": "deep-learning-def-0014",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Adam",
+   "definition": "Optimiseur à taux d’apprentissage adaptatif"
+  },
+  {
+   "id": "deep-learning-def-0015",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "SGD",
+   "definition": "Descente de gradient stochastique"
+  },
+  {
+   "id": "deep-learning-def-0016",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Dropout",
+   "definition": "Désactive des neurones aléatoirement à l’entraînement"
+  },
+  {
+   "id": "deep-learning-def-0017",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Batch Normalization",
+   "definition": "Normalise les activations d’une couche"
+  },
+  {
+   "id": "deep-learning-def-0018",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "CNN",
+   "definition": "Réseau à convolutions pour les images"
+  },
+  {
+   "id": "deep-learning-def-0019",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Convolution",
+   "definition": "Filtre glissant sur l’image"
+  },
+  {
+   "id": "deep-learning-def-0020",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Pooling",
+   "definition": "Réduit la taille des cartes de caractéristiques"
+  },
+  {
+   "id": "deep-learning-def-0021",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "RNN",
+   "definition": "Réseau récurrent pour les séquences"
+  },
+  {
+   "id": "deep-learning-def-0022",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "LSTM",
+   "definition": "RNN avec mémoire longue et portes"
+  },
+  {
+   "id": "deep-learning-def-0023",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GRU",
+   "definition": "Variante simplifiée du LSTM"
+  },
+  {
+   "id": "deep-learning-def-0024",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Gradient qui disparaît",
+   "definition": "Gradients tendant vers zéro en profondeur"
+  },
+  {
+   "id": "deep-learning-def-0025",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Gradient explosif",
+   "definition": "Gradients devenant énormes"
+  },
+  {
+   "id": "deep-learning-def-0026",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Autoencodeur",
+   "definition": "Compresse puis reconstruit les données"
+  },
+  {
+   "id": "deep-learning-def-0027",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GAN",
+   "definition": "Générateur contre discriminateur"
+  },
+  {
+   "id": "deep-learning-def-0028",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "VAE",
+   "definition": "Autoencodeur variationnel génératif"
+  },
+  {
+   "id": "deep-learning-def-0029",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Transformer",
+   "definition": "Architecture basée sur l’attention"
+  },
+  {
+   "id": "deep-learning-def-0030",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Auto-attention",
+   "definition": "Chaque élément pondère les autres de la séquence"
+  },
+  {
+   "id": "deep-learning-def-0031",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Embedding",
+   "definition": "Vecteur dense représentant un mot ou objet"
+  },
+  {
+   "id": "deep-learning-def-0032",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Transfer learning",
+   "definition": "Réutilise un modèle pré-entraîné"
+  },
+  {
+   "id": "deep-learning-def-0033",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fine-tuning",
+   "definition": "Ajuste un modèle pré-entraîné à une tâche"
+  },
+  {
+   "id": "deep-learning-def-0034",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Data augmentation",
+   "definition": "Enrichit les données par transformations"
+  },
+  {
+   "id": "deep-learning-def-0035",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Early stopping",
+   "definition": "Arrête quand la validation stagne"
+  },
+  {
+   "id": "deep-learning-def-0036",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "ResNet",
+   "definition": "Réseau à connexions résiduelles"
+  },
+  {
+   "id": "deep-learning-def-0037",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "U-Net",
+   "definition": "Architecture de segmentation d’images"
+  },
+  {
+   "id": "deep-learning-def-0038",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "YOLO",
+   "definition": "Détection d’objets en temps réel"
+  },
+  {
+   "id": "deep-learning-def-0039",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "ImageNet",
+   "definition": "Grand jeu de données d’images"
+  },
+  {
+   "id": "deep-learning-def-0040",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GPU",
+   "definition": "Processeur parallèle qui accélère l’entraînement"
+  },
+  {
+   "id": "deep-learning-def-0041",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "TPU",
+   "definition": "Puce de Google dédiée aux tenseurs"
+  },
+  {
+   "id": "deep-learning-def-0042",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "PyTorch",
+   "definition": "Framework de deep learning de Meta"
+  },
+  {
+   "id": "deep-learning-def-0043",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "TensorFlow",
+   "definition": "Framework de deep learning de Google"
+  },
+  {
+   "id": "deep-learning-def-0044",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Tenseur",
+   "definition": "Tableau multidimensionnel de nombres"
+  },
+  {
+   "id": "deep-learning-def-0045",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Initialisation de Xavier",
+   "definition": "Poids initialisés selon la taille des couches"
+  },
+  {
+   "id": "deep-learning-def-0046",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Scheduler",
+   "definition": "Fait varier le taux d’apprentissage"
+  },
+  {
+   "id": "deep-learning-def-0047",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Distillation",
+   "definition": "Un petit modèle imite un grand modèle"
+  },
+  {
+   "id": "deep-learning-def-0048",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Quantification",
+   "definition": "Réduit la précision des poids"
+  },
+  {
+   "id": "deep-learning-def-0049",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Élagage de poids",
+   "definition": "Supprime les connexions peu utiles"
+  },
+  {
+   "id": "deep-learning-def-0050",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Segmentation",
+   "definition": "Classe chaque pixel d’une image"
+  },
+  {
+   "id": "deep-learning-def-0051",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Couche dense",
+   "definition": "Chaque neurone relié à toute la couche précédente"
+  },
+  {
+   "id": "deep-learning-def-0052",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Padding",
+   "definition": "Ajoute des bords autour d’une image"
+  },
+  {
+   "id": "deep-learning-def-0053",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Stride",
+   "definition": "Pas de déplacement du filtre"
+  },
+  {
+   "id": "deep-learning-def-0054",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Yann LeCun",
+   "definition": "Père des CNN"
+  },
+  {
+   "id": "deep-learning-def-0055",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Geoffrey Hinton",
+   "definition": "Pionnier de la rétropropagation, prix Turing"
+  },
+  {
+   "id": "deep-learning-def-0056",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Couche cachée",
+   "definition": "Couche intermédiaire entre entrée et sortie"
+  },
+  {
+   "id": "deep-learning-def-0057",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Poids",
+   "definition": "Paramètre multipliant une entrée"
+  },
+  {
+   "id": "deep-learning-def-0058",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Biais du neurone",
+   "definition": "Terme constant ajouté avant l’activation"
+  },
+  {
+   "id": "deep-learning-def-0059",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Leaky ReLU",
+   "definition": "ReLU laissant passer une pente négative"
+  },
+  {
+   "id": "deep-learning-def-0060",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GELU",
+   "definition": "Activation lisse utilisée dans les Transformers"
+  },
+  {
+   "id": "deep-learning-def-0061",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Swish",
+   "definition": "Activation x multiplié par sigmoïde(x)"
+  },
+  {
+   "id": "deep-learning-def-0062",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Perte de Huber",
+   "definition": "Mixte entre erreur quadratique et absolue"
+  },
+  {
+   "id": "deep-learning-def-0063",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Momentum",
+   "definition": "Garde l’inertie des gradients passés"
+  },
+  {
+   "id": "deep-learning-def-0064",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "RMSprop",
+   "definition": "Optimiseur adaptant le pas par gradient récent"
+  },
+  {
+   "id": "deep-learning-def-0065",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "AdamW",
+   "definition": "Adam avec décroissance des poids découplée"
+  },
+  {
+   "id": "deep-learning-def-0066",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Weight decay",
+   "definition": "Pénalise les grands poids"
+  },
+  {
+   "id": "deep-learning-def-0067",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Clipping de gradient",
+   "definition": "Plafonne la norme des gradients"
+  },
+  {
+   "id": "deep-learning-def-0068",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Warmup",
+   "definition": "Début d’entraînement à faible taux"
+  },
+  {
+   "id": "deep-learning-def-0069",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Layer Normalization",
+   "definition": "Normalise sur les features d’un exemple"
+  },
+  {
+   "id": "deep-learning-def-0070",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Connexion résiduelle",
+   "definition": "Ajoute l’entrée à la sortie d’un bloc"
+  },
+  {
+   "id": "deep-learning-def-0071",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Attention multi-têtes",
+   "definition": "Plusieurs attentions en parallèle"
+  },
+  {
+   "id": "deep-learning-def-0072",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Encodage positionnel",
+   "definition": "Indique l’ordre des tokens"
+  },
+  {
+   "id": "deep-learning-def-0073",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Encodeur",
+   "definition": "Transforme l’entrée en représentation"
+  },
+  {
+   "id": "deep-learning-def-0074",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Décodeur",
+   "definition": "Génère la sortie pas à pas"
+  },
+  {
+   "id": "deep-learning-def-0075",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "BERT",
+   "definition": "Transformer bidirectionnel de Google"
+  },
+  {
+   "id": "deep-learning-def-0076",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Vision Transformer",
+   "definition": "Transformer appliqué aux patchs d’images"
+  },
+  {
+   "id": "deep-learning-def-0077",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "CLIP",
+   "definition": "Relie images et textes dans un même espace"
+  },
+  {
+   "id": "deep-learning-def-0078",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Seq2seq",
+   "definition": "Transforme une séquence en une autre"
+  },
+  {
+   "id": "deep-learning-def-0079",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Convolution dilatée",
+   "definition": "Filtre avec trous pour élargir le champ"
+  },
+  {
+   "id": "deep-learning-def-0080",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Champ réceptif",
+   "definition": "Zone d’entrée influençant un neurone"
+  },
+  {
+   "id": "deep-learning-def-0081",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Feature map",
+   "definition": "Sortie d’un filtre de convolution"
+  },
+  {
+   "id": "deep-learning-def-0082",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Global Average Pooling",
+   "definition": "Moyenne chaque carte en un nombre"
+  },
+  {
+   "id": "deep-learning-def-0083",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "VGG",
+   "definition": "CNN profond à petits filtres 3×3"
+  },
+  {
+   "id": "deep-learning-def-0084",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Inception",
+   "definition": "CNN à filtres de tailles multiples"
+  },
+  {
+   "id": "deep-learning-def-0085",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "MobileNet",
+   "definition": "CNN léger pour mobiles"
+  },
+  {
+   "id": "deep-learning-def-0086",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "EfficientNet",
+   "definition": "CNN dimensionné de façon équilibrée"
+  },
+  {
+   "id": "deep-learning-def-0087",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Faster R-CNN",
+   "definition": "Détecteur d’objets en deux étapes"
+  },
+  {
+   "id": "deep-learning-def-0088",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Mask R-CNN",
+   "definition": "Segmentation d’instances"
+  },
+  {
+   "id": "deep-learning-def-0089",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Discriminateur",
+   "definition": "Réseau distinguant vrai et faux dans un GAN"
+  },
+  {
+   "id": "deep-learning-def-0090",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Mode collapse",
+   "definition": "Le GAN ne génère que peu de variété"
+  },
+  {
+   "id": "deep-learning-def-0091",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Espace latent",
+   "definition": "Représentation compressée des données"
+  },
+  {
+   "id": "deep-learning-def-0092",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Apprentissage contrastif",
+   "definition": "Rapproche les paires similaires"
+  },
+  {
+   "id": "deep-learning-def-0093",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Self-supervised",
+   "definition": "Étiquettes créées à partir des données"
+  },
+  {
+   "id": "deep-learning-def-0094",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Multi-task",
+   "definition": "Un réseau apprend plusieurs tâches"
+  },
+  {
+   "id": "deep-learning-def-0095",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Réseau siamois",
+   "definition": "Deux réseaux jumeaux comparant des entrées"
+  },
+  {
+   "id": "deep-learning-def-0096",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "CUDA",
+   "definition": "Plateforme de calcul GPU de NVIDIA"
+  },
+  {
+   "id": "deep-learning-def-0097",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Mixed precision",
+   "definition": "Calcul en demi-précision pour accélérer"
+  },
+  {
+   "id": "deep-learning-def-0098",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Checkpoint",
+   "definition": "Sauvegarde des poids pendant l’entraînement"
+  },
+  {
+   "id": "deep-learning-def-0099",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "ONNX",
+   "definition": "Format d’échange de modèles"
+  },
+  {
+   "id": "deep-learning-def-0100",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Keras",
+   "definition": "API haut niveau de deep learning"
+  },
+  {
+   "id": "deep-learning-def-0101",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Hugging Face",
+   "definition": "Plateforme de modèles et bibliothèques ouverts"
+  },
+  {
+   "id": "deep-learning-def-0102",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "BPTT",
+   "definition": "Rétropropagation appliquée aux RNN dans le temps"
+  },
+  {
+   "id": "deep-learning-def-0103",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Teacher forcing",
+   "definition": "Décodeur alimenté par la vraie sortie précédente"
+  },
+  {
+   "id": "deep-learning-def-0104",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Masque d’attention",
+   "definition": "Empêche de voir les tokens futurs"
+  },
+  {
+   "id": "deep-learning-def-0105",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Cross-attention",
+   "definition": "Le décodeur regarde la sortie de l’encodeur"
+  },
+  {
+   "id": "deep-learning-def-0106",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "T5",
+   "definition": "Transformer traitant toute tâche en texte vers texte"
+  },
+  {
+   "id": "deep-learning-def-0107",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Swin Transformer",
+   "definition": "Transformer hiérarchique à fenêtres glissantes"
+  },
+  {
+   "id": "deep-learning-def-0108",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "DETR",
+   "definition": "Détection d’objets par Transformer"
+  },
+  {
+   "id": "deep-learning-def-0109",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "DDPM",
+   "definition": "Modèle de diffusion débruitant par étapes"
+  },
+  {
+   "id": "deep-learning-def-0110",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Normalizing flow",
+   "definition": "Transformation inversible de distributions"
+  },
+  {
+   "id": "deep-learning-def-0111",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GNN",
+   "definition": "Réseau de neurones appris sur des graphes"
+  },
+  {
+   "id": "deep-learning-def-0112",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Neural ODE",
+   "definition": "Réseau défini par une équation différentielle"
+  },
+  {
+   "id": "deep-learning-def-0113",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Hopfield",
+   "definition": "Réseau à mémoire associative"
+  },
+  {
+   "id": "deep-learning-def-0114",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Machine de Boltzmann",
+   "definition": "Réseau stochastique à unités symétriques"
+  },
+  {
+   "id": "deep-learning-def-0115",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Réseau impulsionnel",
+   "definition": "Neurones qui émettent des pics (spikes)"
+  },
+  {
+   "id": "deep-learning-def-0116",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Pruning structuré",
+   "definition": "Retire des neurones ou filtres entiers"
+  },
+  {
+   "id": "deep-learning-def-0117",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "NAS",
+   "definition": "Recherche automatique d’architecture"
+  },
+  {
+   "id": "deep-learning-def-0118",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "AutoML",
+   "definition": "Automatise la conception de modèles"
+  },
+  {
+   "id": "deep-learning-def-0119",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Few-shot learning",
+   "definition": "Apprend à partir de très peu d’exemples"
+  },
+  {
+   "id": "deep-learning-def-0120",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Méta-apprentissage",
+   "definition": "Apprendre à apprendre"
+  },
+  {
+   "id": "deep-learning-def-0121",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Oubli catastrophique",
+   "definition": "Perte des anciennes tâches en apprenant les nouvelles"
+  },
+  {
+   "id": "deep-learning-def-0122",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Adaptation de domaine",
+   "definition": "Adapte un modèle à un nouveau domaine"
+  },
+  {
+   "id": "deep-learning-def-0123",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Label smoothing",
+   "definition": "Adoucit les étiquettes contre la sur-confiance"
+  },
+  {
+   "id": "deep-learning-def-0124",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Gradient checkpointing",
+   "definition": "Économise la mémoire en recalculant les activations"
+  },
+  {
+   "id": "deep-learning-def-0125",
+   "categorie": "deep-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Parallélisme de données",
+   "definition": "Même modèle, données réparties sur des GPU"
+  }
+ ]
+}

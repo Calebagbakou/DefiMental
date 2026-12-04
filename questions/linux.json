@@ -1,0 +1,856 @@
+{
+ "categorie": "linux",
+ "questions": [
+  {
+   "id": "linux-0001",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "instruction",
+   "enonce": "Quelle commande affiche le répertoire courant ?",
+   "options": [
+    "dir",
+    "cd",
+    "whoami",
+    "ls",
+    "pwd"
+   ],
+   "bonne_reponse": 4,
+   "explication": "pwd (print working directory) affiche le chemin absolu du dossier courant."
+  },
+  {
+   "id": "linux-0002",
+   "categorie": "linux",
+   "sous_theme": "permissions",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait chmod 755 script.sh ?",
+   "options": [
+    "Propriétaire : rwx ; groupe et autres : r-x",
+    "Propriétaire : r-x ; groupe et autres : rwx",
+    "Supprime les droits d’exécution",
+    "Donne tous les droits à tout le monde",
+    "Rend le fichier invisible"
+   ],
+   "bonne_reponse": 0,
+   "explication": "7 = 4+2+1 (rwx) pour le propriétaire ; 5 = 4+1 (r-x) pour le groupe et les autres."
+  },
+  {
+   "id": "linux-0003",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "facile",
+   "type": "comparaison",
+   "enonce": "Quelle est la différence entre > et >> ?",
+   "options": [
+    "> lit un fichier, >> l’écrit",
+    "Aucune différence",
+    "> écrase le fichier, >> ajoute à la fin",
+    "> redirige l’erreur, >> la sortie standard",
+    "> ajoute à la fin, >> écrase le fichier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "> remplace le contenu existant ; >> conserve le contenu et ajoute à la suite."
+  },
+  {
+   "id": "linux-0004",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "instruction",
+   "enonce": "Quelle commande cherche le mot « erreur » dans le fichier app.log ?",
+   "options": [
+    "locate erreur app.log",
+    "cat -s erreur app.log",
+    "grep erreur app.log",
+    "find erreur app.log",
+    "ls erreur app.log"
+   ],
+   "bonne_reponse": 2,
+   "explication": "grep cherche un motif dans le contenu ; find cherche des fichiers par nom ou critères."
+  },
+  {
+   "id": "linux-0005",
+   "categorie": "linux",
+   "sous_theme": "permissions",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quels droits symboliques correspondent à chmod 640 fichier.txt ?",
+   "options": [
+    "r--r-----",
+    "rw-r--r--",
+    "rwxr-----",
+    "rw-rw----",
+    "rw-r-----"
+   ],
+   "bonne_reponse": 4,
+   "explication": "6 = rw-, 4 = r--, 0 = ---, donc rw-r-----."
+  },
+  {
+   "id": "linux-0006",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que signifie le chemin /home/user/Documents ?",
+   "options": [
+    "Fichier système de user",
+    "Dossier Documents à la racine du disque",
+    "Dossier temporaire",
+    "Dossier réservé à root",
+    "Dossier Documents dans le dossier personnel de user"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Un chemin qui commence par / est absolu : racine, puis home, user, Documents."
+  },
+  {
+   "id": "linux-0007",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait cat journal.txt | grep -c ok ?",
+   "options": [
+    "Supprime les lignes contenant « ok »",
+    "Trie les lignes",
+    "Copie journal.txt dans ok",
+    "Compte les lignes contenant « ok »",
+    "Affiche le nombre de fichiers"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le tube | envoie la sortie de cat à grep ; l’option -c affiche le nombre de lignes correspondantes."
+  },
+  {
+   "id": "linux-0008",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Dans mkdir rapport && cd rapport, que se passe-t-il si mkdir échoue ?",
+   "options": [
+    "Le terminal se ferme",
+    "rapport est créé automatiquement",
+    "Le dossier est supprimé",
+    "cd est exécuté quand même",
+    "cd n’est pas exécuté"
+   ],
+   "bonne_reponse": 4,
+   "explication": "&& exécute la commande suivante seulement si la précédente réussit (code de retour 0)."
+  },
+  {
+   "id": "linux-0009",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Laquelle de ces commandes supprime récursivement et sans confirmation tout depuis la racine ?",
+   "options": [
+    "cp -r / /tmp",
+    "tar -czf all.tgz /",
+    "ls -R /",
+    "rm -rf /",
+    "chmod -R 755 /home"
+   ],
+   "bonne_reponse": 3,
+   "explication": "rm -rf supprime récursivement et sans demander ; à ne jamais lancer sur /. Les autres ne détruisent rien."
+  },
+  {
+   "id": "linux-0010",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "instruction",
+   "enonce": "Quelle commande suit en direct les nouvelles lignes ajoutées à /var/log/syslog ?",
+   "options": [
+    "head -f /var/log/syslog",
+    "less -n /var/log/syslog",
+    "tail -f /var/log/syslog",
+    "cat -f /var/log/syslog",
+    "grep -f /var/log/syslog"
+   ],
+   "bonne_reponse": 2,
+   "explication": "tail -f (follow) affiche la fin du fichier puis continue d’afficher les nouvelles lignes."
+  },
+  {
+   "id": "linux-0011",
+   "categorie": "linux",
+   "sous_theme": "processus",
+   "niveau": "intermediaire",
+   "type": "instruction",
+   "enonce": "Quelle commande affiche les processus et leur consommation en temps réel ?",
+   "options": [
+    "ps aux",
+    "kill -l",
+    "top",
+    "free -m",
+    "df -h"
+   ],
+   "bonne_reponse": 2,
+   "explication": "top (ou htop) rafraîchit l’affichage en continu ; ps donne un instantané."
+  },
+  {
+   "id": "linux-0012",
+   "categorie": "linux",
+   "sous_theme": "paquets",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait sudo apt update ?",
+   "options": [
+    "Installe toutes les mises à jour",
+    "Change de distribution",
+    "Supprime les paquets inutiles",
+    "Met à jour la liste des paquets disponibles",
+    "Met à jour le noyau"
+   ],
+   "bonne_reponse": 3,
+   "explication": "apt update rafraîchit l’index des dépôts ; apt upgrade installe ensuite les nouvelles versions."
+  },
+  {
+   "id": "linux-0013",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que produit la commande ls -la ?",
+   "options": [
+    "Seulement les dossiers",
+    "La taille totale du disque",
+    "Une liste triée par taille uniquement",
+    "Les processus actifs",
+    "Une liste détaillée, fichiers cachés inclus"
+   ],
+   "bonne_reponse": 4,
+   "explication": "-l donne le format long (droits, propriétaire, taille, date) et -a ajoute les fichiers commençant par un point."
+  },
+  {
+   "id": "linux-0014",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que fait cd .. ?",
+   "options": [
+    "Crée un dossier nommé ..",
+    "Supprime le dossier courant",
+    "Va à la racine /",
+    "Va au dossier personnel",
+    "Remonte au dossier parent"
+   ],
+   "bonne_reponse": 4,
+   "explication": ".. désigne le dossier parent ; cd - revient au dossier précédent et cd seul va au dossier personnel."
+  },
+  {
+   "id": "linux-0015",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "instruction",
+   "enonce": "Quelle commande copie le dossier photos et tout son contenu vers /backup ?",
+   "options": [
+    "cat photos /backup",
+    "cp -r photos /backup",
+    "cp photos /backup",
+    "mv photos /backup",
+    "ls -r photos /backup"
+   ],
+   "bonne_reponse": 1,
+   "explication": "cp seul refuse de copier un dossier ; l’option -r (récursif) est nécessaire."
+  },
+  {
+   "id": "linux-0016",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "instruction",
+   "enonce": "Quelle commande renomme a.txt en b.txt ?",
+   "options": [
+    "ren a.txt b.txt",
+    "touch a.txt b.txt",
+    "mv a.txt b.txt",
+    "rename a.txt",
+    "cp a.txt b.txt"
+   ],
+   "bonne_reponse": 2,
+   "explication": "mv déplace ou renomme ; cp ferait une copie en gardant a.txt."
+  },
+  {
+   "id": "linux-0017",
+   "categorie": "linux",
+   "sous_theme": "utilisateurs",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que renvoie la commande whoami ?",
+   "options": [
+    "Le nom de l’utilisateur courant",
+    "Le nom de la machine",
+    "L’adresse IP",
+    "La liste des utilisateurs connectés",
+    "Les groupes de l’utilisateur"
+   ],
+   "bonne_reponse": 0,
+   "explication": "hostname donne le nom de la machine, who liste les sessions, id affiche UID et groupes."
+  },
+  {
+   "id": "linux-0018",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que fait touch notes.txt si le fichier n’existe pas ?",
+   "options": [
+    "Affiche son contenu",
+    "Le supprime",
+    "Ouvre l’éditeur nano",
+    "Crée un fichier vide",
+    "Provoque une erreur"
+   ],
+   "bonne_reponse": 3,
+   "explication": "touch crée un fichier vide, ou met à jour sa date de modification s’il existe déjà."
+  },
+  {
+   "id": "linux-0019",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "instruction",
+   "enonce": "Quelle commande affiche la documentation d’une commande, par exemple ls ?",
+   "options": [
+    "what ls",
+    "help ls",
+    "show ls",
+    "doc ls",
+    "man ls"
+   ],
+   "bonne_reponse": 4,
+   "explication": "man ouvre la page de manuel ; on la quitte avec q."
+  },
+  {
+   "id": "linux-0020",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait echo \"ok\" | tee log.txt ?",
+   "options": [
+    "L’ajoute à la fin de log.txt sans l’afficher",
+    "Affiche « ok » et l’écrit dans log.txt",
+    "L’affiche seulement",
+    "L’écrit dans log.txt sans l’afficher",
+    "Lit le contenu de log.txt"
+   ],
+   "bonne_reponse": 1,
+   "explication": "tee duplique l’entrée vers la sortie standard et vers le fichier (avec -a il ajoute au lieu d’écraser)."
+  },
+  {
+   "id": "linux-0021",
+   "categorie": "linux",
+   "sous_theme": "permissions",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Sortie : drwxr-xr-- 2 alice dev 4096 nov 2 notes. Un utilisateur hors du groupe dev peut-il entrer dans ce dossier avec cd ?",
+   "options": [
+    "Non : il n’a pas le droit x",
+    "Oui : tous les dossiers sont accessibles",
+    "Oui, mais en lecture seule",
+    "Non : seul alice peut entrer",
+    "Oui : le droit r suffit"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Pour traverser un dossier il faut x ; les autres n’ont que r-- (le groupe a r-x, donc dev peut entrer)."
+  },
+  {
+   "id": "linux-0022",
+   "categorie": "linux",
+   "sous_theme": "permissions",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait chmod u+x script.sh ?",
+   "options": [
+    "Retire l’exécution au propriétaire",
+    "Ajoute le droit d’exécution au propriétaire",
+    "Rend le fichier exécutable pour le groupe seulement",
+    "Donne l’exécution à tous",
+    "Donne la propriété à l’utilisateur x"
+   ],
+   "bonne_reponse": 1,
+   "explication": "u = propriétaire (user), + ajoute, x = exécution ; a+x l’ajouterait à tous."
+  },
+  {
+   "id": "linux-0023",
+   "categorie": "linux",
+   "sous_theme": "permissions",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Pourquoi fait-on chmod 600 sur une clé privée SSH ?",
+   "options": [
+    "Seul le propriétaire doit pouvoir la lire et l’écrire",
+    "Pour la chiffrer",
+    "Pour accélérer la connexion",
+    "Pour que tout le monde puisse la copier",
+    "Pour la rendre exécutable"
+   ],
+   "bonne_reponse": 0,
+   "explication": "SSH refuse une clé privée lisible par d’autres utilisateurs ; 600 = rw-------."
+  },
+  {
+   "id": "linux-0024",
+   "categorie": "linux",
+   "sous_theme": "permissions",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait chown alice:dev rapport.txt ?",
+   "options": [
+    "Propriétaire dev, groupe alice",
+    "Donne les droits rw à alice et dev",
+    "Propriétaire alice, groupe dev",
+    "Copie le fichier chez alice",
+    "Renomme le fichier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La syntaxe est utilisateur:groupe."
+  },
+  {
+   "id": "linux-0025",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que suggère la sortie : uid=1000(alice) gid=1000(alice) groups=1000(alice),27(sudo) ?",
+   "options": [
+    "alice appartient au groupe sudo",
+    "alice est root",
+    "alice est une machine",
+    "alice n’a aucun groupe",
+    "Son UID 1000 lui donne tous les droits"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Sur Debian/Ubuntu, le groupe sudo autorise l’usage de sudo ; root a l’UID 0, pas 1000."
+  },
+  {
+   "id": "linux-0026",
+   "categorie": "linux",
+   "sous_theme": "utilisateurs",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "À quoi sert l’option -m dans sudo useradd -m bob ?",
+   "options": [
+    "Définir le mot de passe",
+    "Ajouter bob au groupe sudo",
+    "Créer un message de bienvenue",
+    "Créer le dossier personnel /home/bob",
+    "Verrouiller le compte"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sans -m, le dossier personnel n’est pas créé automatiquement ; le mot de passe se définit avec passwd."
+  },
+  {
+   "id": "linux-0027",
+   "categorie": "linux",
+   "sous_theme": "processus",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Pourquoi ps aux | grep nginx affiche-t-il souvent une ligne en trop ?",
+   "options": [
+    "nginx est lancé en double",
+    "Le tube duplique la sortie",
+    "ps liste les fichiers nginx",
+    "grep affiche toujours sa propre ligne",
+    "La commande grep nginx contient elle-même « nginx »"
+   ],
+   "bonne_reponse": 4,
+   "explication": "ps voit le processus grep dont la ligne de commande contient le motif ; on écrit grep [n]ginx ou on utilise pgrep."
+  },
+  {
+   "id": "linux-0028",
+   "categorie": "linux",
+   "sous_theme": "processus",
+   "niveau": "intermediaire",
+   "type": "comparaison",
+   "enonce": "Quelle est la différence entre kill 1234 et kill -9 1234 ?",
+   "options": [
+    "-9 envoie SIGKILL, impossible à intercepter",
+    "-9 envoie SIGTERM",
+    "Aucune différence",
+    "kill 1234 est immédiat, -9 est poli",
+    "-9 met le processus en pause"
+   ],
+   "bonne_reponse": 0,
+   "explication": "kill envoie SIGTERM (arrêt propre possible) ; SIGKILL tue sans laisser le processus nettoyer."
+  },
+  {
+   "id": "linux-0029",
+   "categorie": "linux",
+   "sous_theme": "processus",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait sleep 100 & ?",
+   "options": [
+    "Lance la commande en arrière-plan",
+    "Redirige la sortie vers 100",
+    "Attend 100 minutes",
+    "Répète toutes les 100 secondes",
+    "Lance en tant que root"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le & rend la main au terminal ; jobs liste les tâches et fg en ramène une au premier plan."
+  },
+  {
+   "id": "linux-0030",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "instruction",
+   "enonce": "Quelle commande donne la taille totale d’un dossier ?",
+   "options": [
+    "wc -c dossier",
+    "du -sh dossier",
+    "free -h",
+    "df -h dossier",
+    "ls -l dossier"
+   ],
+   "bonne_reponse": 1,
+   "explication": "du -sh somme l’usage disque du dossier ; df -h montre l’espace libre des partitions."
+  },
+  {
+   "id": "linux-0031",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "instruction",
+   "enonce": "Quelle commande affiche les adresses IP des interfaces réseau ?",
+   "options": [
+    "ping",
+    "curl",
+    "ip a",
+    "ss",
+    "wget"
+   ],
+   "bonne_reponse": 2,
+   "explication": "ip a (ip addr) liste les interfaces et leurs adresses ; ifconfig est l’ancien équivalent."
+  },
+  {
+   "id": "linux-0032",
+   "categorie": "linux",
+   "sous_theme": "reseau",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que montre ss -tuln ?",
+   "options": [
+    "Les fichiers ouverts",
+    "Les connexions SSH uniquement",
+    "Les ports TCP et UDP en écoute, en format numérique",
+    "La table de routage",
+    "Les paquets perdus"
+   ],
+   "bonne_reponse": 2,
+   "explication": "t = TCP, u = UDP, l = en écoute, n = numérique ; utile pour voir quels services écoutent."
+  },
+  {
+   "id": "linux-0033",
+   "categorie": "linux",
+   "sous_theme": "reseau",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait ping -c 4 8.8.8.8 ?",
+   "options": [
+    "Compte 4 sauts",
+    "Envoie 4 requêtes ICMP puis s’arrête",
+    "Télécharge 4 fichiers",
+    "Analyse les 4 premiers ports",
+    "Ping pendant 4 secondes"
+   ],
+   "bonne_reponse": 1,
+   "explication": "-c fixe le nombre de paquets ; sans -c, ping tourne sous Linux jusqu’à Ctrl+C."
+  },
+  {
+   "id": "linux-0034",
+   "categorie": "linux",
+   "sous_theme": "reseau",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que récupère curl -I https://example.com ?",
+   "options": [
+    "La résolution DNS",
+    "Le code source complet",
+    "Le certificat TLS seulement",
+    "Les images de la page",
+    "Uniquement les en-têtes HTTP"
+   ],
+   "bonne_reponse": 4,
+   "explication": "-I envoie une requête HEAD : statut et en-têtes sans le corps."
+  },
+  {
+   "id": "linux-0035",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait ls /absent 2> erreurs.txt ?",
+   "options": [
+    "Écrit le message d’erreur dans erreurs.txt",
+    "Ajoute l’erreur à la fin de erreurs.txt",
+    "Ne fait rien",
+    "Affiche l’erreur à l’écran seulement",
+    "Écrit la sortie normale dans erreurs.txt"
+   ],
+   "bonne_reponse": 0,
+   "explication": "2> redirige le flux d’erreur (descripteur 2) en écrasant ; 2>> ajouterait."
+  },
+  {
+   "id": "linux-0036",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Que fait commande > /dev/null 2>&1 ?",
+   "options": [
+    "Supprime seulement les erreurs",
+    "Exécute la commande en arrière-plan",
+    "Affiche les erreurs seulement",
+    "Supprime la sortie normale et les erreurs",
+    "Enregistre tout dans /dev/null pour plus tard"
+   ],
+   "bonne_reponse": 3,
+   "explication": "> /dev/null jette la sortie ; 2>&1 envoie le flux d’erreur au même endroit que la sortie."
+  },
+  {
+   "id": "linux-0037",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Que fait sort noms.txt | uniq -c ?",
+   "options": [
+    "Trie par nombre de lignes",
+    "Compte le nombre d’occurrences de chaque ligne",
+    "Compte les caractères",
+    "Affiche seulement les lignes uniques",
+    "Supprime les doublons sans les compter"
+   ],
+   "bonne_reponse": 1,
+   "explication": "uniq ne regroupe que les lignes adjacentes, d’où le tri préalable ; -c préfixe chaque ligne par son nombre."
+  },
+  {
+   "id": "linux-0038",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que compte wc -l fichier.txt ?",
+   "options": [
+    "Le nombre de lignes",
+    "Le nombre de dossiers",
+    "Le nombre de fichiers",
+    "Le nombre de caractères",
+    "Le nombre de mots"
+   ],
+   "bonne_reponse": 0,
+   "explication": "-l lignes, -w mots, -c octets."
+  },
+  {
+   "id": "linux-0039",
+   "categorie": "linux",
+   "sous_theme": "bash",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que fait ce script ?",
+   "code": "for f in *.txt; do\n echo \"$f\"\ndone",
+   "options": [
+    "Compte les fichiers .txt",
+    "Renomme les fichiers .txt",
+    "Affiche le nom de chaque fichier .txt du dossier",
+    "Supprime les fichiers .txt",
+    "Affiche le contenu des fichiers .txt"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La boucle parcourt les fichiers correspondant à *.txt et echo affiche leur nom."
+  },
+  {
+   "id": "linux-0040",
+   "categorie": "linux",
+   "sous_theme": "bash",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Que affiche echo 'Salut $USER' ?",
+   "options": [
+    "Salut $USER",
+    "Une erreur",
+    "Salut USER",
+    "Salut (variable vide)",
+    "Salut suivi du nom d’utilisateur"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les apostrophes empêchent l’expansion des variables ; avec des guillemets doubles, $USER serait remplacé."
+  },
+  {
+   "id": "linux-0041",
+   "categorie": "linux",
+   "sous_theme": "redirections",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait test -f config.txt || echo \"absent\" ?",
+   "options": [
+    "Supprime config.txt",
+    "Affiche toujours « absent »",
+    "Affiche « absent » si config.txt n’existe pas",
+    "Crée config.txt",
+    "Affiche « absent » si config.txt existe"
+   ],
+   "bonne_reponse": 2,
+   "explication": "test -f vérifie l’existence d’un fichier ordinaire ; || exécute echo seulement si test échoue."
+  },
+  {
+   "id": "linux-0042",
+   "categorie": "linux",
+   "sous_theme": "archivage",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait tar -czf archive.tar.gz dossier/ ?",
+   "options": [
+    "Liste le contenu de l’archive",
+    "Chiffre le dossier",
+    "Extrait l’archive",
+    "Crée une archive compressée gzip du dossier",
+    "Compresse sans archiver"
+   ],
+   "bonne_reponse": 3,
+   "explication": "c = créer, z = gzip, f = nom du fichier ; x extrait et t liste."
+  },
+  {
+   "id": "linux-0043",
+   "categorie": "linux",
+   "sous_theme": "archivage",
+   "niveau": "intermediaire",
+   "type": "instruction",
+   "enonce": "Quelle commande extrait archive.tar.gz dans le dossier courant ?",
+   "options": [
+    "untar archive.tar.gz",
+    "gzip archive.tar.gz",
+    "tar -czf archive.tar.gz",
+    "tar -xzf archive.tar.gz",
+    "tar -tzf archive.tar.gz"
+   ],
+   "bonne_reponse": 3,
+   "explication": "x = extract, z = gzip, f = fichier."
+  },
+  {
+   "id": "linux-0044",
+   "categorie": "linux",
+   "sous_theme": "archivage",
+   "niveau": "difficile",
+   "type": "situation",
+   "enonce": "Après gzip rapport.txt, que devient le fichier d’origine ?",
+   "options": [
+    "Il est transformé en dossier",
+    "Il est remplacé par rapport.txt.gz",
+    "Il est déplacé dans /tmp",
+    "Il est chiffré",
+    "Il est conservé avec rapport.txt.gz"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Par défaut gzip supprime l’original ; l’option -k le conserve."
+  },
+  {
+   "id": "linux-0045",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que cherche find /var/log -name \"*.log\" -mtime -1 ?",
+   "options": [
+    "Les fichiers .log de plus d’un jour",
+    "Les fichiers .log de moins de 1 Mo",
+    "Les lignes contenant « log »",
+    "Les fichiers .log modifiés il y a moins d’un jour",
+    "Les dossiers nommés log"
+   ],
+   "bonne_reponse": 3,
+   "explication": "find sélectionne par critères : -name le motif, -mtime -1 moins de 24 h."
+  },
+  {
+   "id": "linux-0046",
+   "categorie": "linux",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Que liste find . -type f -size +100M ?",
+   "options": [
+    "Les fichiers de moins de 100 Mo",
+    "Les fichiers modifiés depuis 100 minutes",
+    "Les dossiers de plus de 100 Mo",
+    "Les fichiers de plus de 100 Mo",
+    "Les liens de 100 Mo exactement"
+   ],
+   "bonne_reponse": 3,
+   "explication": "-type f = fichiers ordinaires ; +100M = strictement plus grands que 100 Mo."
+  },
+  {
+   "id": "linux-0047",
+   "categorie": "linux",
+   "sous_theme": "processus",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Que fait journalctl -u nginx -n 20 ?",
+   "options": [
+    "Redémarre nginx 20 fois",
+    "Suit le journal en continu",
+    "Supprime 20 lignes du journal",
+    "Affiche les 20 dernières lignes du journal du service nginx",
+    "Affiche 20 services"
+   ],
+   "bonne_reponse": 3,
+   "explication": "-u filtre par unité systemd, -n limite le nombre de lignes ; -f suivrait en continu."
+  },
+  {
+   "id": "linux-0048",
+   "categorie": "linux",
+   "sous_theme": "bash",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Que fait export PATH=$PATH:/opt/bin ?",
+   "options": [
+    "Rend /opt/bin exécutable",
+    "Déplace les commandes dans /opt/bin",
+    "Supprime /opt/bin du PATH",
+    "Remplace le PATH par /opt/bin",
+    "Ajoute /opt/bin aux dossiers où le shell cherche les commandes"
+   ],
+   "bonne_reponse": 4,
+   "explication": "La variable est modifiée pour la session ; sans $PATH au début, on écraserait toute la liste."
+  },
+  {
+   "id": "linux-0049",
+   "categorie": "linux",
+   "sous_theme": "paquets",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Que fait dpkg -i paquet.deb ?",
+   "options": [
+    "Met à jour tout le système",
+    "Installe un paquet local sans résoudre automatiquement les dépendances",
+    "Liste les paquets",
+    "Télécharge et installe depuis les dépôts",
+    "Supprime le paquet"
+   ],
+   "bonne_reponse": 1,
+   "explication": "dpkg travaille sur des .deb locaux ; apt gère les dépôts et les dépendances."
+  },
+  {
+   "id": "linux-0050",
+   "categorie": "linux",
+   "sous_theme": "permissions",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Pourquoi chmod -R 777 /var/www est-il déconseillé ?",
+   "options": [
+    "Tout utilisateur peut lire, modifier et exécuter les fichiers",
+    "Il supprime les fichiers",
+    "Il retire les droits du propriétaire",
+    "Il bloque l’accès au serveur web",
+    "Il chiffre les fichiers"
+   ],
+   "bonne_reponse": 0,
+   "explication": "777 = rwxrwxrwx : une faille ou un compte compromis suffit pour altérer le site ; préférer des droits minimaux."
+  }
+ ]
+}

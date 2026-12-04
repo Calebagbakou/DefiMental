@@ -1,0 +1,2275 @@
+{
+ "categorie": "machine-learning",
+ "questions": [
+  {
+   "id": "machine-learning-0001",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Un modèle obtient 99 % à l’entraînement et 70 % en test. Diagnostic le plus probable ?",
+   "options": [
+    "Données parfaites",
+    "Biais élevé",
+    "Fuite inversée",
+    "Surapprentissage",
+    "Sous-apprentissage"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un grand écart train/test indique une mauvaise généralisation : régulariser, simplifier, ajouter des données."
+  },
+  {
+   "id": "machine-learning-0002",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Pourquoi normaliser les variables avant k-NN ?",
+   "options": [
+    "Pour réduire k",
+    "Pour équilibrer les classes",
+    "k-NN ne supporte pas les décimaux",
+    "Les distances seraient dominées par les variables à grande échelle",
+    "Pour supprimer le bruit"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Une variable en milliers écraserait une variable en unités dans le calcul des distances."
+  },
+  {
+   "id": "machine-learning-0003",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "facile",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "print(type(3/2))",
+   "options": [
+    "<class 'float'>",
+    "1.5",
+    "<class 'int'>",
+    "<class 'str'>",
+    "<class 'decimal'>"
+   ],
+   "bonne_reponse": 0,
+   "explication": "En Python 3, / renvoie toujours un float ; // renvoie la division entière."
+  },
+  {
+   "id": "machine-learning-0004",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "facile",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "print(7 // 2, 7 % 2)",
+   "options": [
+    "4 1",
+    "3.5 1",
+    "2 1",
+    "3 0",
+    "3 1"
+   ],
+   "bonne_reponse": 4,
+   "explication": "// donne le quotient entier (3) et % le reste (1)."
+  },
+  {
+   "id": "machine-learning-0005",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "prediction",
+   "enonce": "Que se passe-t-il ?",
+   "code": "t = (1, 2, 3)\nt[0] = 9",
+   "options": [
+    "t devient (9, 2, 3)",
+    "NameError",
+    "IndexError",
+    "TypeError : un tuple est immuable",
+    "La ligne est ignorée"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les tuples ne supportent pas l’affectation par indice ; une liste le permettrait."
+  },
+  {
+   "id": "machine-learning-0006",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "facile",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "d = {\"a\": 1, \"b\": 2}\nprint(d.get(\"c\", 0))",
+   "options": [
+    "c",
+    "2",
+    "None",
+    "0",
+    "KeyError"
+   ],
+   "bonne_reponse": 3,
+   "explication": "get renvoie la valeur par défaut (ici 0) si la clé est absente, sans lever d’erreur."
+  },
+  {
+   "id": "machine-learning-0007",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "x = [1, 2, 3, 4, 5]\nprint(x[1:4])",
+   "options": [
+    "[1, 2, 3, 4]",
+    "[2, 3, 4]",
+    "[1, 2, 3]",
+    "[2, 3, 4, 5]",
+    "[2, 3]"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le slicing x[a:b] va de l’indice a inclus à b exclu."
+  },
+  {
+   "id": "machine-learning-0008",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "print([n**2 for n in range(5) if n % 2 == 0])",
+   "options": [
+    "[0, 4, 16]",
+    "[4, 16]",
+    "[0, 1, 4, 9, 16]",
+    "[1, 9]",
+    "[0, 4]"
+   ],
+   "bonne_reponse": 0,
+   "explication": "range(5) donne 0 à 4 ; on garde les pairs (0, 2, 4) puis on les élève au carré."
+  },
+  {
+   "id": "machine-learning-0009",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "print(list(map(lambda x: x*2, filter(lambda x: x > 2, [1, 2, 3, 4]))))",
+   "options": [
+    "[6]",
+    "[6, 8]",
+    "[2, 6, 8]",
+    "[3, 4]",
+    "[2, 4, 6, 8]"
+   ],
+   "bonne_reponse": 1,
+   "explication": "filter garde 3 et 4, puis map les double."
+  },
+  {
+   "id": "machine-learning-0010",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "a = [1, 2]\nb = [3, 4]\nprint(list(zip(a, b)))",
+   "options": [
+    "[(1, 2), (3, 4)]",
+    "[(1, 3, 2, 4)]",
+    "[[1, 3], [2, 4]]",
+    "[1, 2, 3, 4]",
+    "[(1, 3), (2, 4)]"
+   ],
+   "bonne_reponse": 4,
+   "explication": "zip associe les éléments de même position en tuples."
+  },
+  {
+   "id": "machine-learning-0011",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "try:\n int(\"abc\")\nexcept ValueError:\n print(\"A\")\nelse:\n print(\"B\")\nfinally:\n print(\"C\")",
+   "options": [
+    "C seulement",
+    "A puis C",
+    "B puis C",
+    "Une erreur non gérée",
+    "A seulement"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L’exception est capturée (A) ; else ne s’exécute que sans erreur ; finally s’exécute toujours."
+  },
+  {
+   "id": "machine-learning-0012",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "difficile",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "def ajouter(x, l=[]):\n l.append(x)\n return l\najouter(1)\nprint(ajouter(2))",
+   "options": [
+    "[2, 1]",
+    "[2]",
+    "[1, 2, 2]",
+    "[1, 2]",
+    "[1]"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La liste par défaut est créée une seule fois et partagée entre les appels : piège classique. On utilise l=None."
+  },
+  {
+   "id": "machine-learning-0013",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "import json\ns = '{\"a\": [1, 2]}'\nd = json.loads(s)\nprint(d[\"a\"][1])",
+   "options": [
+    "2",
+    "Une erreur",
+    "a",
+    "1",
+    "[1, 2]"
+   ],
+   "bonne_reponse": 0,
+   "explication": "json.loads transforme la chaîne en dictionnaire ; d[\"a\"] est [1, 2] et l’indice 1 donne 2."
+  },
+  {
+   "id": "machine-learning-0014",
+   "categorie": "machine-learning",
+   "sous_theme": "python",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "class Compteur:\n def __init__(self):\n self.n = 0\n def inc(self):\n self.n += 1\nc = Compteur()\nc.inc()\nc.inc()\nprint(c.n)",
+   "options": [
+    "2",
+    "0",
+    "Une erreur",
+    "None",
+    "1"
+   ],
+   "bonne_reponse": 0,
+   "explication": "__init__ met n à 0 ; chaque appel de inc ajoute 1."
+  },
+  {
+   "id": "machine-learning-0015",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que renvoie np.arange(2, 10, 3) ?",
+   "options": [
+    "[3 6 9]",
+    "[2 5 8 11]",
+    "[2 5 8]",
+    "[2 4 6 8]",
+    "[2 5 8 10]"
+   ],
+   "bonne_reponse": 2,
+   "explication": "arange(début, fin exclue, pas) : 2, 5, 8 ; 11 dépasse 10."
+  },
+  {
+   "id": "machine-learning-0016",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que renvoie np.linspace(0, 1, 5) ?",
+   "options": [
+    "[0.25 0.5 0.75 1.]",
+    "[0 1 2 3 4]",
+    "[0. 0.2 0.4 0.6 0.8]",
+    "[0. 0.25 0.5 0.75]",
+    "[0. 0.25 0.5 0.75 1.]"
+   ],
+   "bonne_reponse": 4,
+   "explication": "linspace donne 5 valeurs régulièrement espacées, extrémités incluses."
+  },
+  {
+   "id": "machine-learning-0017",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "facile",
+   "type": "prediction",
+   "enonce": "Que vaut a.shape ?",
+   "code": "a = np.zeros((2, 3))\nprint(a.shape)",
+   "options": [
+    "6",
+    "(2,)",
+    "(2, 3)",
+    "2",
+    "(3, 2)"
+   ],
+   "bonne_reponse": 2,
+   "explication": "shape donne (lignes, colonnes) ; size vaudrait 6 et ndim 2."
+  },
+  {
+   "id": "machine-learning-0018",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Quel est le dtype de np.array([1, 2, 3.5]) ?",
+   "options": [
+    "float32",
+    "object",
+    "int64",
+    "complex128",
+    "float64"
+   ],
+   "bonne_reponse": 4,
+   "explication": "NumPy convertit tous les éléments vers le type commun : un seul décimal suffit à obtenir float64."
+  },
+  {
+   "id": "machine-learning-0019",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "a = np.array([[1, 2, 3], [4, 5, 6]])\nprint(a.sum(axis=0))",
+   "options": [
+    "[5 7]",
+    "[1 2 3 4 5 6]",
+    "21",
+    "[ 6 15]",
+    "[5 7 9]"
+   ],
+   "bonne_reponse": 4,
+   "explication": "axis=0 additionne le long des lignes, colonne par colonne."
+  },
+  {
+   "id": "machine-learning-0020",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Quel est le résultat ?",
+   "code": "np.array([[1], [2]]) + np.array([10, 20])",
+   "options": [
+    "[[11 21] [12 22]]",
+    "Une ValueError de forme",
+    "[[11 20] [12 20]]",
+    "[11 22]",
+    "[[11 12] [21 22]]"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le broadcasting étend (2,1) et (2,) vers (2,2) : chaque ligne reçoit 10 puis 20."
+  },
+  {
+   "id": "machine-learning-0021",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "a = np.arange(6).reshape(2, 3)\nprint(a[1, 2])",
+   "options": [
+    "2",
+    "6",
+    "4",
+    "5",
+    "3"
+   ],
+   "bonne_reponse": 3,
+   "explication": "a vaut [[0 1 2] [3 4 5]] ; la ligne 1, colonne 2 contient 5."
+  },
+  {
+   "id": "machine-learning-0022",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "a = np.array([5, -1, 3, -2])\nprint(a[a > 0])",
+   "options": [
+    "[-1 -2]",
+    "[5 3]",
+    "[0 2]",
+    "[True False True False]",
+    "[5 -1 3 -2]"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le masque booléen a > 0 sélectionne les éléments strictement positifs."
+  },
+  {
+   "id": "machine-learning-0023",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "difficile",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "a = np.array([1, 2, 3, 4])\nb = a[:2]\nb[0] = 99\nprint(a)",
+   "options": [
+    "[99 2 3 4]",
+    "[99 2]",
+    "Une erreur",
+    "[1 2 3 4]",
+    "[99 99 3 4]"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un slicing NumPy renvoie une vue : modifier b modifie a. Il faut b = a[:2].copy() pour isoler."
+  },
+  {
+   "id": "machine-learning-0024",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que vaut A @ B ?",
+   "code": "A = np.array([[1, 2], [3, 4]])\nB = np.array([[1, 0], [0, 1]])",
+   "options": [
+    "[[1 0] [0 4]]",
+    "[[4 6] [4 6]]",
+    "[[2 2] [3 5]]",
+    "[[1 3] [2 4]]",
+    "[[1 2] [3 4]]"
+   ],
+   "bonne_reponse": 4,
+   "explication": "@ est le produit matriciel et B est la matrice identité ; A * B donnerait [[1 0] [0 4]]."
+  },
+  {
+   "id": "machine-learning-0025",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que renvoie np.mean([1, 2, np.nan]) ?",
+   "options": [
+    "1.5",
+    "Une erreur",
+    "0.0",
+    "1.0",
+    "nan"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Un NaN contamine la moyenne ; np.nanmean l’ignore et donnerait 1.5."
+  },
+  {
+   "id": "machine-learning-0026",
+   "categorie": "machine-learning",
+   "sous_theme": "numpy",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quelle est la forme de np.arange(6).reshape(-1, 2) ?",
+   "options": [
+    "(3, 2)",
+    "(2, 3)",
+    "(6, 2)",
+    "(3,)",
+    "(-1, 2)"
+   ],
+   "bonne_reponse": 0,
+   "explication": "-1 laisse NumPy déduire la dimension : 6 / 2 = 3 lignes."
+  },
+  {
+   "id": "machine-learning-0027",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "facile",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "df = pd.DataFrame({\"x\": [1, 2, 3], \"y\": [4, 5, 6]})\nprint(df.shape)",
+   "options": [
+    "3",
+    "6",
+    "(3, 2)",
+    "(2, 3)",
+    "(3,)"
+   ],
+   "bonne_reponse": 2,
+   "explication": "shape donne (nombre de lignes, nombre de colonnes)."
+  },
+  {
+   "id": "machine-learning-0028",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que renvoie df[\"ville\"].value_counts() pour ville = Paris, Lyon, Paris, Nice ?",
+   "options": [
+    "['Paris', 'Lyon', 'Nice']",
+    "Paris 1, Lyon 1, Nice 1",
+    "Paris 2, puis Lyon 1 et Nice 1",
+    "Seulement Paris",
+    "3"
+   ],
+   "bonne_reponse": 2,
+   "explication": "value_counts compte les occurrences et trie par fréquence décroissante ; 3 serait nunique() et la liste unique()."
+  },
+  {
+   "id": "machine-learning-0029",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "instruction",
+   "enonce": "Quelle expression sélectionne la 1re ligne et la 2e colonne par position ?",
+   "options": [
+    "df.iloc[0, 1]",
+    "df.loc[1, 0]",
+    "df.iloc[1, 0]",
+    "df.loc[0, 1]",
+    "df[0][1]"
+   ],
+   "bonne_reponse": 0,
+   "explication": "iloc travaille par positions entières (ligne 0, colonne 1) ; loc travaille avec les étiquettes."
+  },
+  {
+   "id": "machine-learning-0030",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "instruction",
+   "enonce": "Quelle commande garde les lignes où age > 30 ET ville vaut Paris ?",
+   "options": [
+    "df.filter(age > 30, ville == \"Paris\")",
+    "df[df[\"age\"] > 30 and df[\"ville\"] == \"Paris\"]",
+    "df.loc[df[\"age\"] > 30, \"Paris\"]",
+    "df[(df[\"age\"] > 30) & (df[\"ville\"] == \"Paris\")]",
+    "df[df[\"age\"] > 30 & df[\"ville\"] == \"Paris\"]"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Il faut & et des parenthèses (priorité des opérateurs) ; and ne fonctionne pas sur des Series."
+  },
+  {
+   "id": "machine-learning-0031",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "instruction",
+   "enonce": "Quelle commande remplace les valeurs manquantes de age par la moyenne ?",
+   "options": [
+    "df[\"age\"].replace(np.nan)",
+    "df.fillna(\"age\", \"mean\")",
+    "df[\"age\"].dropna(df[\"age\"].mean())",
+    "df[\"age\"].fillna(df[\"age\"].mean())",
+    "df[\"age\"].isna(df[\"age\"].mean())"
+   ],
+   "bonne_reponse": 3,
+   "explication": "fillna remplace les NaN ; dropna les supprime ; isna ne fait que les repérer."
+  },
+  {
+   "id": "machine-learning-0032",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que renvoie pd.Series([1, 2, None, 5]).mean() ?",
+   "options": [
+    "nan",
+    "2.75",
+    "1.6",
+    "2.666…",
+    "2.0"
+   ],
+   "bonne_reponse": 3,
+   "explication": "pandas ignore les NaN : (1 + 2 + 5) / 3."
+  },
+  {
+   "id": "machine-learning-0033",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que affiche ce code ?",
+   "code": "df = pd.DataFrame({\"mag\": [\"A\", \"B\", \"A\", \"B\"], \"ca\": [10, 20, 30, 40]})\nprint(df.groupby(\"mag\")[\"ca\"].sum())",
+   "options": [
+    "A 30, B 70",
+    "A 2, B 2",
+    "100",
+    "A 20, B 30",
+    "A 40, B 60"
+   ],
+   "bonne_reponse": 4,
+   "explication": "A : 10 + 30 = 40 ; B : 20 + 40 = 60 (20 et 30 seraient les moyennes)."
+  },
+  {
+   "id": "machine-learning-0034",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "instruction",
+   "enonce": "Quelle commande ajoute une colonne moy_mag donnant à chaque ligne la moyenne de ca de son magasin ?",
+   "options": [
+    "df[\"moy_mag\"] = df[\"ca\"].mean()",
+    "df[\"moy_mag\"] = df.groupby(\"mag\")[\"ca\"].mean()",
+    "df[\"moy_mag\"] = df.groupby(\"mag\")[\"ca\"].transform(\"mean\")",
+    "df[\"moy_mag\"] = df.groupby(\"mag\")[\"ca\"].agg(\"sum\")",
+    "df[\"moy_mag\"] = df.mean(\"mag\")"
+   ],
+   "bonne_reponse": 2,
+   "explication": "transform conserve la forme d’origine ; mean() renvoie une ligne par magasin, qui ne s’aligne pas sur l’index des lignes (NaN)."
+  },
+  {
+   "id": "machine-learning-0035",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Quelle est la forme du résultat ?",
+   "code": "a = pd.DataFrame({\"id\": [1, 2, 3], \"x\": [\"a\", \"b\", \"c\"]})\nb = pd.DataFrame({\"id\": [2, 3, 4], \"y\": [20, 30, 40]})\nprint(a.merge(b, on=\"id\").shape)",
+   "options": [
+    "(6, 3)",
+    "(3, 3)",
+    "(2, 3)",
+    "(2, 2)",
+    "(4, 3)"
+   ],
+   "bonne_reponse": 2,
+   "explication": "merge est une jointure interne par défaut : seuls les id 2 et 3 sont communs ; colonnes id, x, y."
+  },
+  {
+   "id": "machine-learning-0036",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Avec les mêmes a et b, que donne a.merge(b, on=\"id\", how=\"left\") ?",
+   "options": [
+    "3 lignes ; y vaut 0 pour id = 1",
+    "4 lignes ; y vaut NaN pour id = 4",
+    "Une erreur",
+    "2 lignes ; aucune valeur manquante",
+    "3 lignes ; y vaut NaN pour id = 1"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Un left join garde toutes les lignes de a ; l’id 1 n’a pas de correspondance dans b."
+  },
+  {
+   "id": "machine-learning-0037",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "intermediaire",
+   "type": "instruction",
+   "enonce": "Quelle expression empile deux DataFrames de mêmes colonnes l’un sous l’autre ?",
+   "options": [
+    "df1.join(df2)",
+    "pd.merge(df1, df2)",
+    "pd.concat([df1, df2])",
+    "df1 + df2",
+    "pd.concat([df1, df2], axis=1)"
+   ],
+   "bonne_reponse": 2,
+   "explication": "concat avec axis=0 (défaut) empile ; axis=1 place côte à côte ; merge et join associent par clé ou index."
+  },
+  {
+   "id": "machine-learning-0038",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "difficile",
+   "type": "prediction",
+   "enonce": "Quel est le résultat ?",
+   "code": "df = pd.DataFrame({\"m\": [\"A\", \"A\", \"B\"], \"p\": [\"x\", \"y\", \"x\"], \"v\": [1, 2, 3]})\ndf.pivot_table(index=\"m\", columns=\"p\", values=\"v\", aggfunc=\"sum\")",
+   "options": [
+    "Une erreur à cause des doublons",
+    "A : 3 ; B : 3",
+    "A : x=1, y=2 ; B : x=3, y=NaN",
+    "A : x=3, y=2 ; B : x=3, y=NaN",
+    "A : x=1, y=2 ; B : x=3, y=0"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La combinaison (B, y) n’existe pas dans les données, d’où NaN ; fill_value=0 permettrait de la remplacer."
+  },
+  {
+   "id": "machine-learning-0039",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que renvoie pd.to_datetime(\"2024-03-15\").month ?",
+   "options": [
+    "3",
+    "15",
+    "2024",
+    "mars",
+    "5"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L’attribut month donne le mois en nombre ; day donnerait 15."
+  },
+  {
+   "id": "machine-learning-0040",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que fait df.drop_duplicates() par défaut ?",
+   "options": [
+    "Supprime les lignes totalement identiques en gardant la première",
+    "Supprime les colonnes dupliquées",
+    "Supprime les lignes en double en gardant la dernière",
+    "Remplace les doublons par NaN",
+    "Supprime les doublons de la première colonne seulement"
+   ],
+   "bonne_reponse": 0,
+   "explication": "keep=\"first\" par défaut ; subset permet de limiter aux colonnes choisies."
+  },
+  {
+   "id": "machine-learning-0041",
+   "categorie": "machine-learning",
+   "sous_theme": "pandas",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que fournit df.describe() pour des colonnes numériques ?",
+   "options": [
+    "Le nombre de valeurs manquantes uniquement",
+    "Les types et la mémoire utilisée",
+    "count, mean, std, min, quartiles et max",
+    "La matrice de corrélation",
+    "Les 5 premières lignes"
+   ],
+   "bonne_reponse": 2,
+   "explication": "info() décrit types et mémoire ; head() les premières lignes ; corr() les corrélations."
+  },
+  {
+   "id": "machine-learning-0042",
+   "categorie": "machine-learning",
+   "sous_theme": "encodage",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que renvoie la liste de colonnes ?",
+   "code": "df = pd.DataFrame({\"couleur\": [\"rouge\", \"bleu\", \"rouge\"]})\nprint(pd.get_dummies(df).columns.tolist())",
+   "options": [
+    "['rouge', 'bleu']",
+    "['couleur_0', 'couleur_1']",
+    "['couleur']",
+    "['couleur_rouge', 'couleur_bleu']",
+    "['couleur_bleu', 'couleur_rouge']"
+   ],
+   "bonne_reponse": 4,
+   "explication": "get_dummies nomme les colonnes préfixe_modalité, dans l’ordre alphabétique des modalités."
+  },
+  {
+   "id": "machine-learning-0043",
+   "categorie": "machine-learning",
+   "sous_theme": "encodage",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Avec le même df, que renvoie pd.get_dummies(df, drop_first=True).columns.tolist() ?",
+   "options": [
+    "[]",
+    "['couleur']",
+    "['couleur_bleu']",
+    "['couleur_rouge']",
+    "['couleur_bleu', 'couleur_rouge']"
+   ],
+   "bonne_reponse": 3,
+   "explication": "drop_first supprime la première modalité (bleu, par ordre alphabétique) ; elle est implicite quand rouge vaut 0."
+  },
+  {
+   "id": "machine-learning-0044",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Pourquoi utilise-t-on souvent drop_first=True avec une régression linéaire ?",
+   "options": [
+    "Pour supprimer les modalités rares",
+    "Pour supprimer la première ligne des données",
+    "Pour normaliser les colonnes",
+    "Pour accélérer la lecture du fichier",
+    "Pour éviter la colinéarité parfaite entre indicatrices"
+   ],
+   "bonne_reponse": 4,
+   "explication": "La somme de toutes les indicatrices vaut 1, ce qui duplique la constante : c’est le piège de la variable indicatrice."
+  },
+  {
+   "id": "machine-learning-0045",
+   "categorie": "machine-learning",
+   "sous_theme": "encodage",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Avec pandas 2.x, quel dtype ont par défaut les colonnes créées par pd.get_dummies ?",
+   "options": [
+    "category",
+    "int64",
+    "bool",
+    "float64",
+    "uint8"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Depuis pandas 2.0 le défaut est bool ; dtype=int permet d’obtenir des 0 et 1 numériques."
+  },
+  {
+   "id": "machine-learning-0046",
+   "categorie": "machine-learning",
+   "sous_theme": "encodage",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait pd.get_dummies(df, columns=[\"ville\"]) sur un DataFrame de colonnes nom, age, ville ?",
+   "options": [
+    "Supprime ville sans créer de colonnes",
+    "Ne garde que ville",
+    "Encode toutes les colonnes",
+    "Encode seulement les colonnes numériques",
+    "Encode seulement ville et laisse les autres colonnes intactes"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Sans columns, pandas encode toutes les colonnes de type object ou category."
+  },
+  {
+   "id": "machine-learning-0047",
+   "categorie": "machine-learning",
+   "sous_theme": "encodage",
+   "niveau": "difficile",
+   "type": "situation",
+   "enonce": "Le train contient les villes Paris, Lyon, Nice ; le test seulement Paris et Lyon. Que se passe-t-il si on applique get_dummies séparément ?",
+   "options": [
+    "La colonne manquante est remplie par la moyenne",
+    "Le modèle ignore la colonne Nice sans erreur",
+    "Le test reprend automatiquement les colonnes du train",
+    "pandas aligne automatiquement les colonnes",
+    "Les colonnes diffèrent : il faut les aligner (reindex) ou utiliser un OneHotEncoder ajusté sur le train"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Le test n’a pas ville_Nice : le nombre de features ne correspond plus. Solution : X_test.reindex(columns=X_train.columns, fill_value=0)."
+  },
+  {
+   "id": "machine-learning-0048",
+   "categorie": "machine-learning",
+   "sous_theme": "encodage",
+   "niveau": "difficile",
+   "type": "comparaison",
+   "enonce": "Quand préférer OneHotEncoder à get_dummies ?",
+   "options": [
+    "Jamais : get_dummies est plus complet",
+    "Quand on veut un encodage ordinal",
+    "Seulement avec les arbres de décision",
+    "Dans un pipeline, pour réutiliser les catégories apprises sur le train",
+    "Quand la variable est numérique continue"
+   ],
+   "bonne_reponse": 3,
+   "explication": "OneHotEncoder mémorise les modalités au fit et s’applique de façon cohérente via transform ; get_dummies est pratique pour l’exploration mais sans mémoire."
+  },
+  {
+   "id": "machine-learning-0049",
+   "categorie": "machine-learning",
+   "sous_theme": "encodage",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait OneHotEncoder(handle_unknown=\"ignore\") ?",
+   "options": [
+    "Encode une catégorie inconnue par des zéros au lieu de lever une erreur",
+    "Crée une colonne « inconnu » à chaque appel",
+    "Supprime les lignes inconnues",
+    "Remplace l’inconnue par la modalité la plus fréquente",
+    "Ignore la colonne entière pendant fit"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Pratique en production : une modalité vue seulement au test donne une ligne de zéros."
+  },
+  {
+   "id": "machine-learning-0050",
+   "categorie": "machine-learning",
+   "sous_theme": "encodage",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "LabelEncoder est destiné à…",
+   "options": [
+    "encoder la cible y (étiquettes)",
+    "encoder toutes les features catégorielles",
+    "créer des colonnes binaires",
+    "mettre les données à l’échelle",
+    "imputer les valeurs manquantes"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Il transforme des étiquettes en entiers ; pour les features on préfère OneHotEncoder ou OrdinalEncoder."
+  },
+  {
+   "id": "machine-learning-0051",
+   "categorie": "machine-learning",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quelle séquence évite la fuite de données lors d’une standardisation ?",
+   "options": [
+    "Standardiser y avant le split",
+    "train_test_split, puis fit du scaler sur X_train et transform de X_train et X_test",
+    "fit du scaler sur tout X, puis train_test_split",
+    "fit du scaler sur X_test seulement",
+    "fit_transform séparé sur train et sur test"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les statistiques doivent venir uniquement du train ; sinon le test influence la préparation."
+  },
+  {
+   "id": "machine-learning-0052",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "difficile",
+   "type": "debogage",
+   "enonce": "Quelle erreur contient ce code ?",
+   "code": "X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2)\nsc = StandardScaler()\nX_train = sc.fit_transform(X_train)\nX_test = sc.fit_transform(X_test)",
+   "options": [
+    "train_test_split doit venir après le scaler",
+    "test_size doit valoir 0.5",
+    "Il manque random_state, sinon erreur",
+    "X_test doit utiliser transform, pas fit_transform",
+    "StandardScaler s’applique seulement à y"
+   ],
+   "bonne_reponse": 3,
+   "explication": "fit_transform sur X_test recalcule moyenne et écart-type sur le test : transformation incohérente et fuite."
+  },
+  {
+   "id": "machine-learning-0053",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que renvoie predict_proba pour un classifieur ?",
+   "options": [
+    "La probabilité globale du modèle",
+    "Les poids appris",
+    "Les classes prédites",
+    "Les probabilités de chaque classe pour chaque échantillon",
+    "L’accuracy"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La sortie a la forme (n_échantillons, n_classes) ; predict renvoie directement les classes."
+  },
+  {
+   "id": "machine-learning-0054",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que fait fit_transform(X_train) ?",
+   "options": [
+    "Transforme puis apprend",
+    "Apprend sur X_test puis transforme X_train",
+    "Apprend les paramètres sur X_train puis transforme X_train",
+    "Ajuste le modèle de classification",
+    "Prédit puis apprend"
+   ],
+   "bonne_reponse": 2,
+   "explication": "C’est fit suivi de transform en une seule étape."
+  },
+  {
+   "id": "machine-learning-0055",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Pourquoi préférer strategy=\"median\" pour imputer des salaires avec quelques valeurs extrêmes ?",
+   "options": [
+    "La médiane crée de nouvelles valeurs aléatoires",
+    "La médiane est peu sensible aux valeurs extrêmes",
+    "La médiane est toujours plus proche de la moyenne",
+    "Elle supprime les valeurs aberrantes",
+    "La moyenne ne fonctionne qu’avec des entiers"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Quelques très hauts salaires tireraient la moyenne vers le haut."
+  },
+  {
+   "id": "machine-learning-0056",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "intermediaire",
+   "type": "prediction",
+   "enonce": "Que se passe-t-il lors de pipe.predict(X_test) ?",
+   "code": "pipe = Pipeline([(\"imp\", SimpleImputer(strategy=\"mean\")), (\"sc\", StandardScaler()), (\"clf\", LogisticRegression())])\npipe.fit(X_train, y_train)",
+   "options": [
+    "Erreur : un Pipeline ne peut pas prédire",
+    "Les étapes sont ré-ajustées avec y_test",
+    "Imputation et standardisation sont réappris sur X_test",
+    "X_test est imputé et standardisé avec les paramètres du train, puis classé",
+    "Seul le classifieur est appliqué"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le pipeline appelle transform sur chaque étape puis predict sur la dernière."
+  },
+  {
+   "id": "machine-learning-0057",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "À quoi sert ColumnTransformer ?",
+   "options": [
+    "Convertir des colonnes en dates",
+    "Transformer uniquement la cible",
+    "Choisir automatiquement le meilleur modèle",
+    "Fusionner deux DataFrames",
+    "Appliquer des transformations différentes à différents groupes de colonnes"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Par exemple : imputer et standardiser les numériques, encoder les catégorielles."
+  },
+  {
+   "id": "machine-learning-0058",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "difficile",
+   "type": "prediction",
+   "enonce": "Combien d’ajustements de modèle fait cette recherche (hors réajustement final) ?",
+   "code": "GridSearchCV(RandomForestClassifier(), {\"n_estimators\": [50, 100], \"max_depth\": [3, 5, 10]}, cv=5)",
+   "options": [
+    "6",
+    "15",
+    "5",
+    "10",
+    "30"
+   ],
+   "bonne_reponse": 4,
+   "explication": "2 × 3 = 6 combinaisons, chacune validée sur 5 plis : 30 ajustements."
+  },
+  {
+   "id": "machine-learning-0059",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que renvoie cross_val_score(model, X, y, cv=5) ?",
+   "options": [
+    "Un seul score moyen",
+    "Une matrice de confusion",
+    "Un tableau de 5 scores, un par pli",
+    "Le modèle entraîné",
+    "5 modèles entraînés"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Chaque pli sert une fois de validation ; on calcule ensuite la moyenne et l’écart-type."
+  },
+  {
+   "id": "machine-learning-0060",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "intermediaire",
+   "type": "comparaison",
+   "enonce": "Quand préférer RandomizedSearchCV à GridSearchCV ?",
+   "options": [
+    "Quand on ne veut pas de validation croisée",
+    "Quand il n’y a qu’un hyperparamètre à deux valeurs",
+    "Quand l’espace d’hyperparamètres est grand : on tire n_iter combinaisons au hasard",
+    "Quand on veut tester toutes les combinaisons",
+    "Quand le modèle n’a pas d’hyperparamètres"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Il limite le coût de calcul, souvent pour un résultat proche de la grille complète."
+  },
+  {
+   "id": "machine-learning-0061",
+   "categorie": "machine-learning",
+   "sous_theme": "scikit-learn",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quel est l’effet de stratify=y dans train_test_split ?",
+   "options": [
+    "Les lignes sont triées par classe",
+    "Le test contient uniquement la classe majoritaire",
+    "Les données sont normalisées",
+    "Les classes rares sont supprimées",
+    "Les proportions de classes sont conservées dans train et test"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Utile avec des classes déséquilibrées, pour éviter un test sans classe minoritaire."
+  },
+  {
+   "id": "machine-learning-0062",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Détection de fraude (1 % de fraudes). Quelles métriques privilégier ?",
+   "options": [
+    "Le nombre de colonnes",
+    "Le R²",
+    "Rappel et précision (ou F1), pas l’exactitude",
+    "L’exactitude seule",
+    "Le MAE"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un modèle qui ne détecte jamais de fraude aurait 99 % d’exactitude mais un rappel nul."
+  },
+  {
+   "id": "machine-learning-0063",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Matrice : VP = 30, FP = 20, FN = 10, VN = 40. Quel est le rappel ?",
+   "options": [
+    "60 %",
+    "50 %",
+    "40 %",
+    "75 %",
+    "67 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Rappel = VP / (VP + FN) = 30 / 40 = 75 % ; la précision vaut 30 / 50 = 60 %."
+  },
+  {
+   "id": "machine-learning-0064",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Une précision de 0,5 et un rappel de 1,0 donnent un F1 de…",
+   "options": [
+    "0,75",
+    "0,25",
+    "1,0",
+    "0,5",
+    "0,67"
+   ],
+   "bonne_reponse": 4,
+   "explication": "F1 = 2 × 0,5 × 1 / (0,5 + 1) ≈ 0,67 : moyenne harmonique, tirée vers la plus petite valeur."
+  },
+  {
+   "id": "machine-learning-0065",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Dépistage d’une maladie grave : modèle A (précision 90 %, rappel 60 %), modèle B (précision 70 %, rappel 90 %). Lequel choisir pour manquer le moins de malades ?",
+   "options": [
+    "A, car 90 + 60 > 70 + 90",
+    "Les deux sont équivalents",
+    "B, car son rappel est plus élevé",
+    "Aucun : il faut du R²",
+    "A, car sa précision est plus élevée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Manquer peu de malades = peu de faux négatifs = rappel élevé ; on accepte plus de fausses alertes."
+  },
+  {
+   "id": "machine-learning-0066",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Erreurs de prédiction : 2, −2, 4, −4. Quel est le MAE ?",
+   "options": [
+    "12",
+    "3,16",
+    "10",
+    "0",
+    "3"
+   ],
+   "bonne_reponse": 4,
+   "explication": "MAE = (2 + 2 + 4 + 4) / 4 = 3 ; la moyenne brute des erreurs serait 0."
+  },
+  {
+   "id": "machine-learning-0067",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Avec les mêmes erreurs 2, −2, 4, −4, quel est le RMSE ?",
+   "options": [
+    "5",
+    "0",
+    "10",
+    "3",
+    "≈ 3,16"
+   ],
+   "bonne_reponse": 4,
+   "explication": "MSE = (4 + 4 + 16 + 16) / 4 = 10 ; RMSE = √10 ≈ 3,16, supérieur au MAE car les grandes erreurs pèsent plus."
+  },
+  {
+   "id": "machine-learning-0068",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Que signifie un R² négatif sur le jeu de test ?",
+   "options": [
+    "Le modèle est parfait",
+    "Le modèle surestime toujours",
+    "Les données contiennent des NaN",
+    "Le modèle fait moins bien qu’un modèle prédisant toujours la moyenne",
+    "Il y a une erreur de calcul impossible"
+   ],
+   "bonne_reponse": 3,
+   "explication": "R² compare à la prédiction constante égale à la moyenne ; sous 0, c’est pire que cette référence."
+  },
+  {
+   "id": "machine-learning-0069",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "On abaisse le seuil de décision de 0,5 à 0,3. Que se passe-t-il généralement ?",
+   "options": [
+    "Rien ne change",
+    "L’AUC change",
+    "Le rappel diminue et la précision augmente",
+    "Le rappel augmente et la précision tend à diminuer",
+    "La précision et le rappel augmentent tous deux"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Davantage d’exemples sont classés positifs : moins de faux négatifs, plus de faux positifs. L’AUC ne dépend pas du seuil."
+  },
+  {
+   "id": "machine-learning-0070",
+   "categorie": "machine-learning",
+   "sous_theme": "evaluation",
+   "niveau": "intermediaire",
+   "type": "interpretation",
+   "enonce": "Un modèle de classification a une AUC de 0,5. Que conclure ?",
+   "options": [
+    "Il est correct à 50 %, donc moyen",
+    "Il ne fait pas mieux qu’un classement au hasard",
+    "Il est parfait",
+    "Il inverse toujours les classes",
+    "Il manque 50 % de données"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L’AUC mesure la capacité à classer les positifs avant les négatifs ; 0,5 correspond au hasard, 1 à un classement parfait."
+  },
+  {
+   "id": "machine-learning-def-0001",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Apprentissage supervisé",
+   "definition": "Apprend à partir de données étiquetées"
+  },
+  {
+   "id": "machine-learning-def-0002",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Apprentissage non supervisé",
+   "definition": "Trouve des structures sans étiquettes"
+  },
+  {
+   "id": "machine-learning-def-0003",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Apprentissage par renforcement",
+   "definition": "Apprend par essais, récompenses et pénalités"
+  },
+  {
+   "id": "machine-learning-def-0004",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Semi-supervisé",
+   "definition": "Mélange données étiquetées et non étiquetées"
+  },
+  {
+   "id": "machine-learning-def-0005",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Régression linéaire",
+   "definition": "Prédit une valeur continue par une droite"
+  },
+  {
+   "id": "machine-learning-def-0006",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Régression logistique",
+   "definition": "Classification binaire via sigmoïde"
+  },
+  {
+   "id": "machine-learning-def-0007",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "k-NN",
+   "definition": "Classe selon les k voisins les plus proches"
+  },
+  {
+   "id": "machine-learning-def-0008",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "k-means",
+   "definition": "Regroupe les données en k clusters"
+  },
+  {
+   "id": "machine-learning-def-0009",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "SVM",
+   "definition": "Sépare les classes avec une marge maximale"
+  },
+  {
+   "id": "machine-learning-def-0010",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Arbre de décision",
+   "definition": "Décisions successives en branches"
+  },
+  {
+   "id": "machine-learning-def-0011",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Random Forest",
+   "definition": "Ensemble d’arbres de décision combinés"
+  },
+  {
+   "id": "machine-learning-def-0012",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Gradient Boosting",
+   "definition": "Arbres ajoutés pour corriger les erreurs précédentes"
+  },
+  {
+   "id": "machine-learning-def-0013",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Naïve Bayes",
+   "definition": "Classifieur probabiliste basé sur Bayes"
+  },
+  {
+   "id": "machine-learning-def-0014",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "PCA",
+   "definition": "Réduit la dimension en gardant la variance"
+  },
+  {
+   "id": "machine-learning-def-0015",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Surapprentissage",
+   "definition": "Le modèle mémorise le train et généralise mal"
+  },
+  {
+   "id": "machine-learning-def-0016",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Sous-apprentissage",
+   "definition": "Le modèle est trop simple pour les données"
+  },
+  {
+   "id": "machine-learning-def-0017",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Biais",
+   "definition": "Erreur due à des hypothèses trop simples"
+  },
+  {
+   "id": "machine-learning-def-0018",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Variance",
+   "definition": "Sensibilité aux données d’entraînement"
+  },
+  {
+   "id": "machine-learning-def-0019",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Validation croisée",
+   "definition": "Évalue sur plusieurs découpages"
+  },
+  {
+   "id": "machine-learning-def-0020",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Jeu de test",
+   "definition": "Données réservées à l’évaluation finale"
+  },
+  {
+   "id": "machine-learning-def-0021",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Précision",
+   "definition": "Part des positifs prédits réellement positifs"
+  },
+  {
+   "id": "machine-learning-def-0022",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Rappel",
+   "definition": "Part des vrais positifs retrouvés"
+  },
+  {
+   "id": "machine-learning-def-0023",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "F1-score",
+   "definition": "Moyenne harmonique de précision et rappel"
+  },
+  {
+   "id": "machine-learning-def-0024",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Matrice de confusion",
+   "definition": "Tableau des prédictions correctes et erronées"
+  },
+  {
+   "id": "machine-learning-def-0025",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Courbe ROC",
+   "definition": "Compare taux de vrais et faux positifs"
+  },
+  {
+   "id": "machine-learning-def-0026",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "AUC",
+   "definition": "Aire sous la courbe ROC"
+  },
+  {
+   "id": "machine-learning-def-0027",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "MSE",
+   "definition": "Erreur quadratique moyenne"
+  },
+  {
+   "id": "machine-learning-def-0028",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Régularisation",
+   "definition": "Pénalise la complexité du modèle"
+  },
+  {
+   "id": "machine-learning-def-0029",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Lasso (L1)",
+   "definition": "Régularisation favorisant des coefficients nuls"
+  },
+  {
+   "id": "machine-learning-def-0030",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Ridge (L2)",
+   "definition": "Pénalise le carré des coefficients"
+  },
+  {
+   "id": "machine-learning-def-0031",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Descente de gradient",
+   "definition": "Minimise une fonction en suivant sa pente"
+  },
+  {
+   "id": "machine-learning-def-0032",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Taux d’apprentissage",
+   "definition": "Taille du pas de la descente de gradient"
+  },
+  {
+   "id": "machine-learning-def-0033",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Hyperparamètre",
+   "definition": "Réglage fixé avant l’entraînement"
+  },
+  {
+   "id": "machine-learning-def-0034",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Feature engineering",
+   "definition": "Création de variables utiles au modèle"
+  },
+  {
+   "id": "machine-learning-def-0035",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Normalisation",
+   "definition": "Met les variables à une échelle comparable"
+  },
+  {
+   "id": "machine-learning-def-0036",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "One-hot encoding",
+   "definition": "Transforme une catégorie en vecteur binaire"
+  },
+  {
+   "id": "machine-learning-def-0037",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fuite de données",
+   "definition": "Info du test utilisée pendant l’entraînement"
+  },
+  {
+   "id": "machine-learning-def-0038",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Déséquilibre de classes",
+   "definition": "Une classe domine largement les autres"
+  },
+  {
+   "id": "machine-learning-def-0039",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "SMOTE",
+   "definition": "Suréchantillonne la classe minoritaire"
+  },
+  {
+   "id": "machine-learning-def-0040",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Bagging",
+   "definition": "Modèles entraînés sur échantillons bootstrap"
+  },
+  {
+   "id": "machine-learning-def-0041",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Stacking",
+   "definition": "Un méta-modèle combine d’autres modèles"
+  },
+  {
+   "id": "machine-learning-def-0042",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "DBSCAN",
+   "definition": "Clustering basé sur la densité"
+  },
+  {
+   "id": "machine-learning-def-0043",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Clustering hiérarchique",
+   "definition": "Regroupe en dendrogramme"
+  },
+  {
+   "id": "machine-learning-def-0044",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Q-learning",
+   "definition": "Renforcement basé sur une table de valeurs"
+  },
+  {
+   "id": "machine-learning-def-0045",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Détection d’anomalies",
+   "definition": "Repère les points atypiques"
+  },
+  {
+   "id": "machine-learning-def-0046",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Série temporelle",
+   "definition": "Données ordonnées dans le temps"
+  },
+  {
+   "id": "machine-learning-def-0047",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Scikit-learn",
+   "definition": "Bibliothèque Python de ML classique"
+  },
+  {
+   "id": "machine-learning-def-0048",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Entropie",
+   "definition": "Mesure du désordre utilisée dans les arbres"
+  },
+  {
+   "id": "machine-learning-def-0049",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Indice de Gini",
+   "definition": "Mesure d’impureté d’un nœud"
+  },
+  {
+   "id": "machine-learning-def-0050",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Apprentissage en ligne",
+   "definition": "Mise à jour au fil des données"
+  },
+  {
+   "id": "machine-learning-def-0051",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "t-SNE",
+   "definition": "Visualise en 2D en gardant le voisinage"
+  },
+  {
+   "id": "machine-learning-def-0052",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Corrélation",
+   "definition": "Lien linéaire entre deux variables"
+  },
+  {
+   "id": "machine-learning-def-0053",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Jeu de validation",
+   "definition": "Sert à régler les hyperparamètres"
+  },
+  {
+   "id": "machine-learning-def-0054",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Régression polynomiale",
+   "definition": "Ajuste une courbe de degré n"
+  },
+  {
+   "id": "machine-learning-def-0055",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Elastic Net",
+   "definition": "Combine régularisations L1 et L2"
+  },
+  {
+   "id": "machine-learning-def-0056",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Arbre de régression",
+   "definition": "Arbre prédisant une valeur numérique"
+  },
+  {
+   "id": "machine-learning-def-0057",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Extra Trees",
+   "definition": "Forêt à seuils de coupure aléatoires"
+  },
+  {
+   "id": "machine-learning-def-0058",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "XGBoost",
+   "definition": "Implémentation populaire de gradient boosting"
+  },
+  {
+   "id": "machine-learning-def-0059",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "LightGBM",
+   "definition": "Boosting rapide de Microsoft"
+  },
+  {
+   "id": "machine-learning-def-0060",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "AdaBoost",
+   "definition": "Boosting pondérant les exemples mal classés"
+  },
+  {
+   "id": "machine-learning-def-0061",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Noyau (kernel)",
+   "definition": "Rend des données séparables dans un autre espace"
+  },
+  {
+   "id": "machine-learning-def-0062",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Hyperplan",
+   "definition": "Frontière de séparation dans un espace"
+  },
+  {
+   "id": "machine-learning-def-0063",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Vecteurs de support",
+   "definition": "Points les plus proches de la frontière"
+  },
+  {
+   "id": "machine-learning-def-0064",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Maximum de vraisemblance",
+   "definition": "Paramètres rendant les données les plus probables"
+  },
+  {
+   "id": "machine-learning-def-0065",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "EM",
+   "definition": "Algorithme d’espérance-maximisation"
+  },
+  {
+   "id": "machine-learning-def-0066",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "GMM",
+   "definition": "Mélange de gaussiennes pour le clustering"
+  },
+  {
+   "id": "machine-learning-def-0067",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Silhouette",
+   "definition": "Mesure la qualité d’un clustering"
+  },
+  {
+   "id": "machine-learning-def-0068",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Méthode du coude",
+   "definition": "Choisit k via la baisse d’inertie"
+  },
+  {
+   "id": "machine-learning-def-0069",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Inertie",
+   "definition": "Somme des distances aux centres de clusters"
+  },
+  {
+   "id": "machine-learning-def-0070",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "LDA",
+   "definition": "Analyse discriminante linéaire"
+  },
+  {
+   "id": "machine-learning-def-0071",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Sélection de variables",
+   "definition": "Garde les variables les plus utiles"
+  },
+  {
+   "id": "machine-learning-def-0072",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Imputation",
+   "definition": "Remplace les valeurs manquantes"
+  },
+  {
+   "id": "machine-learning-def-0073",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Outlier",
+   "definition": "Valeur aberrante"
+  },
+  {
+   "id": "machine-learning-def-0074",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Standardisation",
+   "definition": "Centre et réduit les variables"
+  },
+  {
+   "id": "machine-learning-def-0075",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Min-Max",
+   "definition": "Ramène les valeurs entre 0 et 1"
+  },
+  {
+   "id": "machine-learning-def-0076",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Grid Search",
+   "definition": "Teste toutes les combinaisons d’hyperparamètres"
+  },
+  {
+   "id": "machine-learning-def-0077",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Random Search",
+   "definition": "Teste des hyperparamètres tirés au hasard"
+  },
+  {
+   "id": "machine-learning-def-0078",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Optimisation bayésienne",
+   "definition": "Choisit intelligemment les hyperparamètres"
+  },
+  {
+   "id": "machine-learning-def-0079",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "MAE",
+   "definition": "Erreur absolue moyenne"
+  },
+  {
+   "id": "machine-learning-def-0080",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "RMSE",
+   "definition": "Racine de l’erreur quadratique moyenne"
+  },
+  {
+   "id": "machine-learning-def-0081",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "R²",
+   "definition": "Part de variance expliquée par le modèle"
+  },
+  {
+   "id": "machine-learning-def-0082",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Spécificité",
+   "definition": "Part des vrais négatifs retrouvés"
+  },
+  {
+   "id": "machine-learning-def-0083",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Exactitude",
+   "definition": "Part des prédictions correctes"
+  },
+  {
+   "id": "machine-learning-def-0084",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Log-loss",
+   "definition": "Perte probabiliste en classification"
+  },
+  {
+   "id": "machine-learning-def-0085",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Théorème de Bayes",
+   "definition": "Relie probabilités conditionnelles inverses"
+  },
+  {
+   "id": "machine-learning-def-0086",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Compromis biais-variance",
+   "definition": "Équilibre entre simplicité et flexibilité"
+  },
+  {
+   "id": "machine-learning-def-0087",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Hold-out",
+   "definition": "Découpage simple en train et test"
+  },
+  {
+   "id": "machine-learning-def-0088",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Leave-one-out",
+   "definition": "Validation croisée avec un seul exemple de test"
+  },
+  {
+   "id": "machine-learning-def-0089",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Pipeline",
+   "definition": "Enchaînement automatisé de traitements et modèle"
+  },
+  {
+   "id": "machine-learning-def-0090",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Apprentissage actif",
+   "definition": "Le modèle demande les étiquettes utiles"
+  },
+  {
+   "id": "machine-learning-def-0091",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Filtrage collaboratif",
+   "definition": "Recommande via les goûts d’utilisateurs similaires"
+  },
+  {
+   "id": "machine-learning-def-0092",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Cold start",
+   "definition": "Manque de données sur un nouvel utilisateur"
+  },
+  {
+   "id": "machine-learning-def-0093",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "MLOps",
+   "definition": "Déploiement et suivi des modèles en production"
+  },
+  {
+   "id": "machine-learning-def-0094",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Dérive des données",
+   "definition": "Les données réelles changent avec le temps"
+  },
+  {
+   "id": "machine-learning-def-0095",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Récompense",
+   "definition": "Signal d’évaluation d’une action en renforcement"
+  },
+  {
+   "id": "machine-learning-def-0096",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Politique",
+   "definition": "Stratégie choisissant l’action selon l’état"
+  },
+  {
+   "id": "machine-learning-def-0097",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Exploration vs exploitation",
+   "definition": "Essayer du nouveau ou utiliser le meilleur connu"
+  },
+  {
+   "id": "machine-learning-def-0098",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fonction de valeur",
+   "definition": "Espérance de gain depuis un état"
+  },
+  {
+   "id": "machine-learning-def-0099",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "SARSA",
+   "definition": "Renforcement sur la politique effectivement suivie"
+  },
+  {
+   "id": "machine-learning-def-0100",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Bandit manchot",
+   "definition": "Choix répété entre options incertaines"
+  },
+  {
+   "id": "machine-learning-def-0101",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Biais de sélection",
+   "definition": "Échantillon non représentatif de la population"
+  },
+  {
+   "id": "machine-learning-def-0102",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Échantillonnage stratifié",
+   "definition": "Garde les proportions des classes"
+  },
+  {
+   "id": "machine-learning-def-0103",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Bootstrap",
+   "definition": "Rééchantillonnage avec remise"
+  },
+  {
+   "id": "machine-learning-def-0104",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Intervalle de confiance",
+   "definition": "Plage plausible d’une valeur estimée"
+  },
+  {
+   "id": "machine-learning-def-0105",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Valeur-p",
+   "definition": "Probabilité d’un résultat sous l’hypothèse nulle"
+  },
+  {
+   "id": "machine-learning-def-0106",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Théorème central limite",
+   "definition": "Les moyennes tendent vers une loi normale"
+  },
+  {
+   "id": "machine-learning-def-0107",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Loi normale",
+   "definition": "Distribution en cloche symétrique"
+  },
+  {
+   "id": "machine-learning-def-0108",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Covariance",
+   "definition": "Variation conjointe de deux variables"
+  },
+  {
+   "id": "machine-learning-def-0109",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Multicolinéarité",
+   "definition": "Variables explicatives fortement corrélées"
+  },
+  {
+   "id": "machine-learning-def-0110",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Résidu",
+   "definition": "Écart entre valeur réelle et prédite"
+  },
+  {
+   "id": "machine-learning-def-0111",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Hétéroscédasticité",
+   "definition": "Variance des erreurs non constante"
+  },
+  {
+   "id": "machine-learning-def-0112",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Courbe d’apprentissage",
+   "definition": "Performance selon la taille des données"
+  },
+  {
+   "id": "machine-learning-def-0113",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Calibration",
+   "definition": "Probabilités prédites fidèles aux fréquences réelles"
+  },
+  {
+   "id": "machine-learning-def-0114",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Seuil de décision",
+   "definition": "Valeur à partir de laquelle on prédit « positif »"
+  },
+  {
+   "id": "machine-learning-def-0115",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Faux positif",
+   "definition": "Prédit positif alors que c’est négatif"
+  },
+  {
+   "id": "machine-learning-def-0116",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Faux négatif",
+   "definition": "Prédit négatif alors que c’est positif"
+  },
+  {
+   "id": "machine-learning-def-0117",
+   "categorie": "machine-learning",
+   "sous_theme": "glossaire",
+   "niveau": "facile",
+   "type": "definition",
+   "terme": "Fléau de la dimension",
+   "definition": "Données éparses en grande dimension"
+  }
+ ]
+}

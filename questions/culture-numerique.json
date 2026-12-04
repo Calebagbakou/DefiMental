@@ -1,0 +1,56 @@
+{
+ "categorie": "culture-numerique",
+ "questions": [
+  {
+   "id": "culture-numerique-0001",
+   "categorie": "culture-numerique",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Qui a publié en 1843 un programme pour la machine analytique de Babbage ?",
+   "options": [
+    "John von Neumann",
+    "Ada Lovelace",
+    "Claude Shannon",
+    "Grace Hopper",
+    "Alan Turing"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Ada Lovelace a décrit un algorithme de calcul des nombres de Bernoulli."
+  },
+  {
+   "id": "culture-numerique-0002",
+   "categorie": "culture-numerique",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quel protocole traduit un nom de domaine en adresse IP ?",
+   "options": [
+    "DNS",
+    "ARP",
+    "DHCP",
+    "SMTP",
+    "FTP"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le DNS est l’annuaire du Web. DHCP attribue des adresses IP aux machines."
+  },
+  {
+   "id": "culture-numerique-0003",
+   "categorie": "culture-numerique",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quel port est utilisé par défaut par HTTPS ?",
+   "options": [
+    "25",
+    "21",
+    "443",
+    "80",
+    "22"
+   ],
+   "bonne_reponse": 2,
+   "explication": "80 = HTTP, 22 = SSH, 21 = FTP, 25 = SMTP."
+  }
+ ]
+}

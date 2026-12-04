@@ -1,0 +1,857 @@
+{
+ "categorie": "cybersecurite",
+ "questions": [
+  {
+   "id": "cybersecurite-0001",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que signifient C, I, A dans la triade CIA ?",
+   "options": [
+    "Contrôle, Identité, Authentification",
+    "Confidentialité, Intégrité, Disponibilité",
+    "Chiffrement, Inspection, Audit",
+    "Contrôle, Intégrité, Archivage",
+    "Confidentialité, Identification, Accès"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Garder les données secrètes, non altérées et accessibles quand nécessaire."
+  },
+  {
+   "id": "cybersecurite-0002",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "situation",
+   "enonce": "Une attaque par déni de service distribué (DDoS) vise surtout…",
+   "options": [
+    "l’intégrité",
+    "la non-répudiation",
+    "la disponibilité",
+    "la confidentialité",
+    "la traçabilité"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Elle sature un service pour le rendre inaccessible aux utilisateurs légitimes."
+  },
+  {
+   "id": "cybersecurite-0003",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quelle phrase différencie correctement chiffrement, encodage et hachage ?",
+   "options": [
+    "Le hachage utilise toujours une clé publique",
+    "Les trois sont réversibles avec une clé",
+    "L’encodage protège la confidentialité grâce à une clé",
+    "Le chiffrement est à sens unique, le hachage est réversible",
+    "Le hachage est à sens unique, le chiffrement est réversible avec une clé, l’encodage sans clé"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Base64 est un encodage (aucun secret), AES un chiffrement (clé), SHA-256 un hachage (empreinte irréversible)."
+  },
+  {
+   "id": "cybersecurite-0004",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Pourquoi stocker les mots de passe sous forme de hachage salé ?",
+   "options": [
+    "Pour pouvoir retrouver le mot de passe en cas d’oubli",
+    "Pour éviter tout hachage",
+    "Pour les chiffrer avec la clé de l’utilisateur",
+    "Pour les rendre plus courts",
+    "Le sel rend les tables précalculées inefficaces et distingue deux mots de passe identiques"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Un sel aléatoire unique par mot de passe empêche les rainbow tables ; on utilise aussi un algorithme lent (bcrypt, Argon2)."
+  },
+  {
+   "id": "cybersecurite-0005",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Un courriel urgent prétend venir de votre banque et demande de cliquer sur http://banque-secure-login.example pour « éviter la fermeture du compte ». Meilleure réaction ?",
+   "options": [
+    "Cliquer puis changer son mot de passe",
+    "Ne pas cliquer, passer par l’application ou le site officiel et signaler le message",
+    "Répondre en donnant son numéro de client",
+    "Transférer le courriel à ses contacts",
+    "Ouvrir la pièce jointe pour vérifier"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Urgence, menace, lien suspect et domaine inhabituel sont des signes classiques de phishing."
+  },
+  {
+   "id": "cybersecurite-0006",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que garantit HTTPS par rapport à HTTP ?",
+   "options": [
+    "Une protection contre tous les virus",
+    "L’anonymat total",
+    "Un site plus rapide uniquement",
+    "Le chiffrement des échanges et l’authentification du serveur via un certificat",
+    "Que le site est légitime et sans malware"
+   ],
+   "bonne_reponse": 3,
+   "explication": "TLS chiffre le trafic et vérifie l’identité du serveur ; il ne garantit pas que le contenu soit honnête."
+  },
+  {
+   "id": "cybersecurite-0007",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "debogage",
+   "enonce": "Quelle faille présente ce code simplifié ?",
+   "code": "requete = \"SELECT * FROM users WHERE nom='\" + saisie + \"'\"",
+   "options": [
+    "Dépassement de tampon",
+    "CSRF",
+    "XSS stocké",
+    "Injection SQL",
+    "Force brute"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La saisie est concaténée à la requête et peut y injecter du SQL. Défense : requêtes paramétrées."
+  },
+  {
+   "id": "cybersecurite-0008",
+   "categorie": "cybersecurite",
+   "sous_theme": "authentification",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quelle mesure protège le mieux un compte dont le mot de passe a fuité ?",
+   "options": [
+    "L’authentification multifacteur",
+    "Réutiliser le même mot de passe partout",
+    "Allonger la durée de session",
+    "Changer la couleur de l’interface",
+    "Désactiver le pare-feu"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un second facteur empêche l’accès avec le seul mot de passe volé."
+  },
+  {
+   "id": "cybersecurite-0009",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quel principe consiste à n’accorder que les droits strictement nécessaires ?",
+   "options": [
+    "La séparation des tâches",
+    "La défense en profondeur",
+    "Le chiffrement de bout en bout",
+    "La non-répudiation",
+    "Le moindre privilège"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Il limite les dégâts si un compte est compromis."
+  },
+  {
+   "id": "cybersecurite-0010",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "situation",
+   "enonce": "Alice veut envoyer un message confidentiel à Bob en cryptographie asymétrique. Que doit-elle utiliser ?",
+   "options": [
+    "La clé publique de Bob",
+    "Une clé symétrique publiée",
+    "Sa propre clé publique",
+    "Sa propre clé privée",
+    "La clé privée de Bob"
+   ],
+   "bonne_reponse": 0,
+   "explication": "On chiffre avec la clé publique du destinataire ; seul Bob, avec sa clé privée, peut déchiffrer. Signer se fait avec la clé privée de l’expéditeur."
+  },
+  {
+   "id": "cybersecurite-0011",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Une page affiche sans filtrage les commentaires des utilisateurs et un script s’exécute chez les visiteurs. Quelle faille ?",
+   "options": [
+    "XSS (Cross-Site Scripting)",
+    "Injection SQL",
+    "Parcours de répertoires",
+    "Déni de service",
+    "CSRF"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le contenu non échappé est interprété comme du code. Défenses : échapper les sorties, CSP."
+  },
+  {
+   "id": "cybersecurite-0012",
+   "categorie": "cybersecurite",
+   "sous_theme": "ingenierie-sociale",
+   "niveau": "facile",
+   "type": "comparaison",
+   "enonce": "Quelle différence entre phishing et spear phishing ?",
+   "options": [
+    "Le spear phishing cible une personne ou organisation précise avec un message personnalisé",
+    "Le phishing est toujours ciblé",
+    "Ce sont deux noms pour la même attaque",
+    "Le spear phishing passe par le téléphone",
+    "Le spear phishing ne contient jamais de lien"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le spear phishing exploite des informations sur la victime, ce qui le rend plus crédible."
+  },
+  {
+   "id": "cybersecurite-0013",
+   "categorie": "cybersecurite",
+   "sous_theme": "reponse-incident",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Quelle mesure limite le mieux les dégâts d’un ransomware ?",
+   "options": [
+    "Un fond d’écran protégé",
+    "Désactiver les mises à jour",
+    "Payer rapidement la rançon",
+    "Des sauvegardes hors ligne testées régulièrement",
+    "Renommer les fichiers sensibles"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Une sauvegarde déconnectée permet de restaurer sans payer ; payer ne garantit pas la récupération."
+  },
+  {
+   "id": "cybersecurite-0014",
+   "categorie": "cybersecurite",
+   "sous_theme": "reseau",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Quel est le rôle d’un pare-feu ?",
+   "options": [
+    "Filtrer le trafic réseau selon des règles",
+    "Détecter les virus dans les courriels",
+    "Chiffrer les disques",
+    "Sauvegarder les données",
+    "Générer des mots de passe"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Il autorise ou bloque les flux d’après adresses, ports et protocoles."
+  },
+  {
+   "id": "cybersecurite-0015",
+   "categorie": "cybersecurite",
+   "sous_theme": "reseau",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que fait un VPN ?",
+   "options": [
+    "Rend l’utilisateur totalement anonyme",
+    "Crée un tunnel chiffré entre l’appareil et un réseau distant",
+    "Supprime les virus",
+    "Remplace le pare-feu",
+    "Accélère toujours la connexion"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Il protège le trafic des écoutes locales (Wi-Fi public) mais ne garantit ni anonymat total ni protection contre les malwares."
+  },
+  {
+   "id": "cybersecurite-0016",
+   "categorie": "cybersecurite",
+   "sous_theme": "authentification",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Quel mot de passe est le plus sûr ?",
+   "options": [
+    "Une longue phrase de passe unique",
+    "Le nom de son animal",
+    "Le même mot de passe avec un chiffre ajouté",
+    "Azerty123!",
+    "La date de naissance"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La longueur et l’unicité comptent plus que la complexité apparente ; un gestionnaire permet d’en avoir un par site."
+  },
+  {
+   "id": "cybersecurite-0017",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Quelle caractéristique distingue un ver informatique ?",
+   "options": [
+    "Il s’installe uniquement par clé USB",
+    "Il se propage seul à travers les réseaux",
+    "Il a besoin qu’on ouvre une pièce jointe",
+    "Il espionne le clavier",
+    "Il chiffre les fichiers"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Contrairement à un virus qui s’attache à un programme, un ver se réplique de façon autonome."
+  },
+  {
+   "id": "cybersecurite-0018",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que caractérise un cheval de Troie ?",
+   "options": [
+    "Une attaque par saturation",
+    "Un programme d’apparence légitime qui cache une charge malveillante",
+    "Un pare-feu défaillant",
+    "Un programme qui se copie seul",
+    "Un mot de passe réutilisé"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Il trompe l’utilisateur pour être installé ; il ne se réplique pas forcément."
+  },
+  {
+   "id": "cybersecurite-0019",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Un lien piégé déclenche un virement car le navigateur envoie automatiquement le cookie de session de la banque. Quelle attaque ?",
+   "options": [
+    "CSRF",
+    "Déni de service",
+    "Force brute",
+    "Injection SQL",
+    "XSS"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le site malveillant fait émettre une requête avec l’identité de la victime ; défenses : jeton anti-CSRF, cookies SameSite."
+  },
+  {
+   "id": "cybersecurite-0020",
+   "categorie": "cybersecurite",
+   "sous_theme": "reseau",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Sur un Wi-Fi public, un attaquant s’interpose et lit les échanges entre un client et un serveur. Quelle attaque ?",
+   "options": [
+    "L’homme du milieu (MITM)",
+    "Le déni de service",
+    "Le ransomware",
+    "Le dépassement de tampon",
+    "Le phishing"
+   ],
+   "bonne_reponse": 0,
+   "explication": "HTTPS ou un VPN rendent les données illisibles pour l’intercepteur."
+  },
+  {
+   "id": "cybersecurite-0021",
+   "categorie": "cybersecurite",
+   "sous_theme": "reseau",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Une réponse DNS falsifiée redirige vers un faux site de banque. De quelle attaque s’agit-il ?",
+   "options": [
+    "Injection SQL",
+    "Cross-Site Scripting",
+    "Empoisonnement du cache DNS (DNS spoofing)",
+    "Force brute",
+    "Ransomware"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le nom de domaine légitime est associé à une mauvaise adresse IP ; DNSSEC et un résolveur de confiance réduisent le risque."
+  },
+  {
+   "id": "cybersecurite-0022",
+   "categorie": "cybersecurite",
+   "sous_theme": "reseau",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quel protocole de sécurité Wi-Fi faut-il éviter car il est cassé ?",
+   "options": [
+    "WPA3",
+    "802.1X avec EAP-TLS",
+    "WPA2 avec AES",
+    "WEP",
+    "WPA3-Enterprise"
+   ],
+   "bonne_reponse": 3,
+   "explication": "WEP se casse en quelques minutes ; préférer WPA3 ou au minimum WPA2-AES."
+  },
+  {
+   "id": "cybersecurite-0023",
+   "categorie": "cybersecurite",
+   "sous_theme": "reseau",
+   "niveau": "intermediaire",
+   "type": "comparaison",
+   "enonce": "Quelle est la différence entre un IDS et un IPS ?",
+   "options": [
+    "Les deux sont des antivirus",
+    "L’IPS peut bloquer le trafic malveillant, l’IDS alerte seulement",
+    "L’IPS ne fonctionne qu’en Wi-Fi",
+    "L’IDS chiffre, l’IPS signe",
+    "L’IDS bloque, l’IPS alerte"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un IDS observe et signale ; un IPS est placé en ligne et agit."
+  },
+  {
+   "id": "cybersecurite-0024",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Pourquoi MD5 est-il déconseillé pour garantir l’intégrité ?",
+   "options": [
+    "Des collisions sont faciles à produire",
+    "Il est réversible",
+    "Il est trop lent",
+    "Il utilise une clé publique",
+    "Il produit des empreintes trop longues"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Deux fichiers différents peuvent avoir la même empreinte MD5 ; utiliser SHA-256 ou mieux."
+  },
+  {
+   "id": "cybersecurite-0025",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que garantit une signature numérique ?",
+   "options": [
+    "La disponibilité du service",
+    "L’anonymat de l’expéditeur",
+    "La compression du message",
+    "L’authenticité de l’auteur et l’intégrité du message",
+    "La confidentialité du message"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Signée avec la clé privée, vérifiée avec la clé publique ; elle ne chiffre pas le contenu."
+  },
+  {
+   "id": "cybersecurite-0026",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quel est le rôle d’une autorité de certification ?",
+   "options": [
+    "Héberger les sites web",
+    "Bloquer les sites dangereux",
+    "Attester qu’une clé publique appartient à une identité",
+    "Chiffrer le trafic",
+    "Générer les clés privées des sites"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Elle signe les certificats ; le navigateur vérifie la chaîne jusqu’à une racine de confiance."
+  },
+  {
+   "id": "cybersecurite-0027",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Pourquoi TLS utilise-t-il d’abord l’asymétrique puis le symétrique ?",
+   "options": [
+    "Pour utiliser deux certificats",
+    "Le symétrique est plus sûr pour l’échange de clés",
+    "L’asymétrique établit une clé partagée ; le symétrique chiffre les données plus vite",
+    "Le symétrique sert à signer",
+    "L’asymétrique est plus rapide pour de gros volumes"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les algorithmes asymétriques sont lents ; on s’en sert pour négocier une clé de session."
+  },
+  {
+   "id": "cybersecurite-0028",
+   "categorie": "cybersecurite",
+   "sous_theme": "authentification",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Un attaquant teste des couples identifiant/mot de passe issus d’une fuite sur un autre site. Quelle attaque ?",
+   "options": [
+    "Attaque par dictionnaire hors ligne",
+    "XSS",
+    "Credential stuffing",
+    "Injection de commande",
+    "Spear phishing"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Elle exploite la réutilisation des mots de passe ; défenses : mots de passe uniques, MFA, détection."
+  },
+  {
+   "id": "cybersecurite-0029",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Quelle mesure ralentit efficacement une attaque par force brute sur un formulaire de connexion ?",
+   "options": [
+    "Allonger le texte de la page",
+    "Utiliser HTTP",
+    "Afficher le mot de passe",
+    "Limiter le nombre de tentatives",
+    "Supprimer les journaux"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Délais croissants, verrouillage temporaire et CAPTCHA réduisent les essais possibles."
+  },
+  {
+   "id": "cybersecurite-0030",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que décrit la défense en profondeur ?",
+   "options": [
+    "Utiliser un seul pare-feu très puissant",
+    "Cacher le réseau",
+    "Superposer plusieurs couches de protection",
+    "Autoriser tout en interne",
+    "Chiffrer uniquement les mots de passe"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Si une couche tombe, les suivantes limitent l’impact."
+  },
+  {
+   "id": "cybersecurite-0031",
+   "categorie": "cybersecurite",
+   "sous_theme": "securite-web",
+   "niveau": "difficile",
+   "type": "debogage",
+   "enonce": "Quelle faille dans ce code Python ?",
+   "code": "os.system(\"ping -c 1 \" + host)",
+   "options": [
+    "Injection SQL",
+    "CSRF",
+    "Dépassement d’entier",
+    "Injection de commande",
+    "XSS"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Une valeur comme « 8.8.8.8; commande » ajouterait une seconde commande ; utiliser subprocess avec une liste d’arguments et valider l’entrée."
+  },
+  {
+   "id": "cybersecurite-0032",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "L’URL /telecharger?fichier=../../etc/passwd renvoie un fichier système. Quelle faille ?",
+   "options": [
+    "Parcours de répertoires (path traversal)",
+    "CSRF",
+    "XSS réfléchi",
+    "Déni de service",
+    "Injection SQL"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les séquences ../ sortent du dossier prévu ; il faut normaliser et valider les chemins."
+  },
+  {
+   "id": "cybersecurite-0033",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "En changeant id=1042 en id=1043 dans l’URL, un utilisateur voit la facture d’un autre. Quelle faille ?",
+   "options": [
+    "Mot de passe faible",
+    "Faille de chiffrement",
+    "Phishing",
+    "Injection SQL",
+    "Contrôle d’accès défaillant (IDOR)"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Le serveur ne vérifie pas que la ressource appartient à l’utilisateur connecté."
+  },
+  {
+   "id": "cybersecurite-0034",
+   "categorie": "cybersecurite",
+   "sous_theme": "securite-web",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "À quoi sert l’attribut HttpOnly d’un cookie ?",
+   "options": [
+    "Interdire l’envoi du cookie à d’autres sites",
+    "Forcer HTTPS",
+    "Empêcher JavaScript de lire le cookie",
+    "Faire expirer le cookie",
+    "Chiffrer le cookie"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Il limite le vol de session par XSS ; Secure force HTTPS, SameSite limite l’envoi inter-sites."
+  },
+  {
+   "id": "cybersecurite-0035",
+   "categorie": "cybersecurite",
+   "sous_theme": "securite-web",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que fait l’en-tête HSTS ?",
+   "options": [
+    "Interdit l’affichage en iframe",
+    "Bloque les scripts externes",
+    "Active l’authentification forte",
+    "Chiffre les cookies",
+    "Oblige le navigateur à utiliser HTTPS pour ce site"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Après une première visite en HTTPS, le navigateur refuse HTTP pendant une durée donnée."
+  },
+  {
+   "id": "cybersecurite-0036",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Qu’est-ce qu’une faille « zero-day » ?",
+   "options": [
+    "Un virus qui efface les données le jour 0",
+    "Une faille corrigée automatiquement",
+    "Une faille découverte il y a zéro jour sur un site",
+    "Une faille inconnue de l’éditeur, sans correctif disponible",
+    "Une attaque sans victime"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les défenseurs n’ont « zéro jour » pour préparer un correctif ; on réduit l’exposition (segmentation, surveillance)."
+  },
+  {
+   "id": "cybersecurite-0037",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que mesure le score CVSS d’une vulnérabilité ?",
+   "options": [
+    "Son prix sur le marché",
+    "Le nombre de machines touchées",
+    "Sa probabilité d’être exploitée demain",
+    "Sa gravité sur une échelle de 0 à 10",
+    "Sa date de découverte"
+   ],
+   "bonne_reponse": 3,
+   "explication": "CVSS note la sévérité technique ; la priorisation tient aussi compte de l’exposition réelle."
+  },
+  {
+   "id": "cybersecurite-0038",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "facile",
+   "type": "theorique",
+   "enonce": "Que désigne l’OSINT ?",
+   "options": [
+    "Un type de malware",
+    "Un pare-feu applicatif",
+    "Le renseignement à partir de sources ouvertes",
+    "Un protocole de chiffrement",
+    "Un standard d’audit interne"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Il exploite des informations publiques (sites, réseaux sociaux, registres), en défense comme en attaque."
+  },
+  {
+   "id": "cybersecurite-0039",
+   "categorie": "cybersecurite",
+   "sous_theme": "reponse-incident",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Que prévoit la règle de sauvegarde 3-2-1 ?",
+   "options": [
+    "3 serveurs, 2 pare-feux, 1 VPN",
+    "3 mots de passe, 2 facteurs, 1 clé",
+    "3 jours, 2 semaines, 1 mois",
+    "3 copies, sur 2 supports, dont 1 hors site",
+    "3 sauvegardes sur le même disque"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Elle protège contre la panne, l’erreur humaine, le ransomware et le sinistre local."
+  },
+  {
+   "id": "cybersecurite-0040",
+   "categorie": "cybersecurite",
+   "sous_theme": "reponse-incident",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Que représente le RPO dans un plan de reprise ?",
+   "options": [
+    "Le temps maximal de remise en service",
+    "Le coût de la sauvegarde",
+    "Le niveau de chiffrement",
+    "Le nombre de sauvegardes",
+    "La perte de données maximale acceptable, exprimée en durée"
+   ],
+   "bonne_reponse": 4,
+   "explication": "Le RTO est la durée d’indisponibilité tolérée ; le RPO fixe la fréquence minimale des sauvegardes."
+  },
+  {
+   "id": "cybersecurite-0041",
+   "categorie": "cybersecurite",
+   "sous_theme": "reponse-incident",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Un poste est confirmé infecté par un ransomware. Quelle est la première action ?",
+   "options": [
+    "L’isoler du réseau",
+    "Le redémarrer jusqu’à la disparition du message",
+    "Payer la rançon",
+    "Le formater immédiatement",
+    "Prévenir les attaquants"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L’isolement évite la propagation ; ensuite : analyse, éradication, restauration depuis une sauvegarde saine, retour d’expérience."
+  },
+  {
+   "id": "cybersecurite-0042",
+   "categorie": "cybersecurite",
+   "sous_theme": "ingenierie-sociale",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Un faux technicien appelle et demande votre mot de passe « pour une maintenance ». Quelle attaque ?",
+   "options": [
+    "Credential stuffing",
+    "Vishing (hameçonnage vocal)",
+    "DDoS",
+    "Ransomware",
+    "Smishing"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le vishing est l’ingénierie sociale par téléphone ; on ne communique jamais son mot de passe."
+  },
+  {
+   "id": "cybersecurite-0043",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "facile",
+   "type": "situation",
+   "enonce": "Une clé USB inconnue est laissée sur un parking, étiquetée « Salaires ». Quelle technique d’ingénierie sociale est utilisée ?",
+   "options": [
+    "Le DNS spoofing",
+    "Le tailgating",
+    "La force brute",
+    "Le quishing",
+    "Le baiting (appât)"
+   ],
+   "bonne_reponse": 4,
+   "explication": "L’attaquant exploite la curiosité ; on ne branche jamais un support inconnu."
+  },
+  {
+   "id": "cybersecurite-0044",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Le site « paypa1.com » imite « paypal.com ». De quoi s’agit-il ?",
+   "options": [
+    "Typosquatting",
+    "Spoofing ARP",
+    "Injection SQL",
+    "XSS",
+    "Ransomware"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un domaine visuellement proche trompe les victimes ; il faut vérifier soigneusement l’adresse."
+  },
+  {
+   "id": "cybersecurite-0045",
+   "categorie": "cybersecurite",
+   "sous_theme": "cryptographie",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Pourquoi une clé de sécurité FIDO2 protège-t-elle mieux que le code reçu par SMS ?",
+   "options": [
+    "FIDO2 n’exige aucun matériel",
+    "FIDO2 mémorise le mot de passe",
+    "Elle résiste au phishing et au SIM swapping",
+    "Le SMS ne peut pas être perdu",
+    "Le SMS est chiffré de bout en bout"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La clé lie l’authentification au vrai domaine du site ; les SMS peuvent être détournés."
+  },
+  {
+   "id": "cybersecurite-0046",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Comment vérifier qu’un fichier téléchargé n’a pas été altéré ?",
+   "options": [
+    "Vérifier sa taille uniquement",
+    "Comparer son empreinte SHA-256 à celle publiée par l’éditeur",
+    "Le renommer",
+    "Le chiffrer avec AES",
+    "Regarder son icône"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L’empreinte change si un seul bit diffère ; elle doit venir d’un canal de confiance."
+  },
+  {
+   "id": "cybersecurite-0047",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "difficile",
+   "type": "theorique",
+   "enonce": "Pourquoi désactiver la connexion SSH directe de root (PermitRootLogin no) ?",
+   "options": [
+    "Cela accélère la connexion",
+    "Cela chiffre le trafic",
+    "Cela supprime le compte root",
+    "Root ne peut pas utiliser SSH techniquement",
+    "Root est une cible connue des attaques par force brute"
+   ],
+   "bonne_reponse": 4,
+   "explication": "On se connecte avec un compte normal et des clés SSH, puis on élève les privilèges avec sudo."
+  },
+  {
+   "id": "cybersecurite-0048",
+   "categorie": "cybersecurite",
+   "sous_theme": "reseau",
+   "niveau": "difficile",
+   "type": "situation",
+   "enonce": "Un faux serveur DHCP distribue une mauvaise passerelle aux clients. Quel est le risque principal ?",
+   "options": [
+    "Le DNS cesse d’exister",
+    "Le pare-feu est désactivé",
+    "Le trafic passe par l’attaquant (interception ou redirection)",
+    "Les mots de passe sont changés",
+    "Les disques sont chiffrés"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le client fait confiance à la première offre DHCP ; le DHCP snooping sur les commutateurs limite ce risque."
+  },
+  {
+   "id": "cybersecurite-0049",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "theorique",
+   "enonce": "Où placer un serveur web accessible depuis Internet ?",
+   "options": [
+    "Sur le même réseau que les sauvegardes",
+    "Directement dans le réseau interne",
+    "Sur le poste du directeur",
+    "Dans une DMZ séparée du réseau interne",
+    "Sans pare-feu"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La DMZ isole les services exposés ; s’il est compromis, l’attaquant n’atteint pas directement le réseau interne."
+  },
+  {
+   "id": "cybersecurite-0050",
+   "categorie": "cybersecurite",
+   "sous_theme": "general",
+   "niveau": "intermediaire",
+   "type": "situation",
+   "enonce": "Dans une entreprise, la personne qui crée un virement ne peut pas l’approuver. Quel principe est appliqué ?",
+   "options": [
+    "La non-répudiation",
+    "La défense en profondeur",
+    "La séparation des tâches",
+    "Le moindre privilège",
+    "Le chiffrement de bout en bout"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Deux personnes doivent intervenir, ce qui limite la fraude et les erreurs ; ce n’est pas la même chose que restreindre les droits d’un seul compte."
+  }
+ ]
+}
