@@ -1,5 +1,5 @@
 // Chargement par catégorie + validation des banques JSON. Aucun accès au DOM (testable sous Node).
-export const LEVELS = ["facile", "intermediaire", "difficile"];
+export const LEVELS = ["facile", "moyen", "intermediaire", "difficile"];
 export const TYPES = ["theorique", "code", "situation", "comparaison", "instruction", "prediction", "debogage", "interpretation", "definition", "flashcard", "generateur"];
 export const isQcm = q => !["definition", "flashcard", "generateur"].includes(q.type);
 const ne = s => typeof s === "string" && s.trim().length > 0;

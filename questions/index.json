@@ -78,7 +78,8 @@
    "nom": "Culture générale — Génie en herbe",
    "description": "Géographie, sciences, littérature, arts, musique et histoire",
    "fichiers": [
-    "culture-generale.json"
+    "culture-generale.json",
+    "culture-generale-maths.json"
    ]
   },
   {

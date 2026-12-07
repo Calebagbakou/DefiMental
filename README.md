@@ -30,7 +30,7 @@ Les modules ES et `fetch` exigent un serveur HTTP : **le double-clic sur index.h
   "id": "machine-learning-0071",
   "categorie": "machine-learning",
   "sous_theme": "pandas",
-  "niveau": "facile | intermediaire | difficile",
+  "niveau": "facile | moyen | intermediaire | difficile",
   "type": "theorique | code | situation | comparaison | instruction | prediction | debogage | interpretation",
   "enonce": "Que affiche ce code ?",
   "code": "df = pd.DataFrame({\"x\": [1, 2]})\nprint(df.shape)",
@@ -56,7 +56,7 @@ Autres types de banque :
 Une catégorie peut avoir plusieurs fichiers (ex. `linux.json` + `linux-defis.json`) : ils sont fusionnés et validés ensemble.
 
 ## Sessions
-Nombre de questions (20, 50, 100, 200, 500, 1000, toutes), niveaux, types et ordre aléatoire sont indépendants de la taille de la banque. Aucune question n'apparaît deux fois ; si la banque est trop petite, la session est raccourcie avec un message. Ordre de priorité quand toutes les sources sont cochées : QCM rédigés → questions générées → définitions → défis libres. Le mode « Toutes » plafonne les questions générées à 100. La session en cours est sauvegardée à chaque réponse (« Reprendre »). Pendant le quiz, la bonne réponse n'est jamais révélée ; les corrections et explications sont dans « À revoir ».
+Nombre de questions (20, 50, 100, 200, 500, 1000, toutes), niveaux, types, durée (fixe ou selon le niveau : 3 s facile, 5 s moyen, 7 s intermédiaire, 10 s difficile) et ordre aléatoire sont indépendants de la taille de la banque. Aucune question n'apparaît deux fois ; si la banque est trop petite, la session est raccourcie avec un message. Ordre de priorité quand toutes les sources sont cochées : QCM rédigés → questions générées → définitions → défis libres. Le mode « Toutes » plafonne les questions générées à 100. La session en cours est sauvegardée à chaque réponse (« Reprendre »). Pendant le quiz, la bonne réponse n'est jamais révélée ; les corrections et explications sont dans « À revoir ».
 
 ## Mode concours (limites assumées)
 Un site web ne peut **ni empêcher les captures d'écran ni garantir l'intégrité** d'une épreuve. Le mode concours dissuade et journalise : sélection de texte, clic droit, copier/couper/coller et raccourcis (Ctrl+C/X/A/S/P/U, F12) bloqués ; changements d'onglet, perte de focus et touche PrintScreen **détectés et enregistrés avec heure et nature** ; questions masquées quand la page passe en arrière-plan ; avertissement affiché. **Aucune pénalité automatique** : le résultat affiche seulement un résumé informatif.
@@ -67,3 +67,4 @@ Seules deux fonctions touchent aux données : `loadIndex`/`loadCategory` (`js/qu
 
 ## Contenu importé
 Les défis Linux (`questions/linux-defis.json`, 500 questions) viennent du fichier `Linux_500_defis_1.md` (cours de 2013) : réponses reprises telles quelles, certaines utilisent des outils anciens (`apt-get`, `ifconfig`, `netstat`).
+La banque de culture générale (`questions/culture-generale-maths.json`) comprend 938 QCM adaptés de *1000 questions-quiz mathématiques, vol. 1* de Charles-É. Jean (Récréomath). Les questions Oui/Non et Vrai/Faux à deux choix ainsi que les énoncés dupliqués ont été écartés pour respecter le format à cinq choix de l’application.

@@ -1,15 +1,15 @@
 import { loadIndex, loadCategory, isQcm, LEVELS } from "./questions.js";
-import { buildSession, COUNTS, points } from "./quiz.js";
+import { buildSession, COUNTS, points, timeLimitSeconds } from "./quiz.js";
 import { GENERATORS } from "./generators.js";
 import { Timer } from "./timer.js";
 import { Security } from "./security.js";
 import { renderResults, esc, fmt } from "./results.js";
 import { saveSession, loadSession, clearSession, recordResult, history } from "./storage.js";
 
-const $ = s => document.querySelector(s), LV = { facile: "Facile", intermediaire: "Intermédiaire", difficile: "Difficile" };
-let INDEX, CAT, DATA, S, lock = false, wt;
+const $ = s => document.querySelector(s), LV = { facile: "Facile", moyen: "Moyen", intermediaire: "Intermédiaire", difficile: "Difficile" };
+let INDEX, CAT, DATA, S, lock = false, wt, currentLimit = 10000;
 const sec = new Security(msg => { const w = $("#warn"); w.textContent = msg; w.classList.remove("hide"); clearTimeout(wt); wt = setTimeout(() => w.classList.add("hide"), 5000); });
-const timer = new Timer(l => { $("#bar").style.width = l / (S.opts.limit * 10) + "%"; $("#t").textContent = Math.ceil(l / 1000); $("#t").style.color = l < 3000 ? "var(--ko)" : "var(--ac)"; }, () => answer(-1));
+const timer = new Timer(l => { $("#bar").style.width = l / (currentLimit / 100) + "%"; $("#t").textContent = Math.ceil(l / 1000); $("#t").style.color = l < 3000 ? "var(--ko)" : "var(--ac)"; }, () => answer(-1));
 const show = id => ["m", "s", "g", "e"].forEach(k => $("#" + k).classList.toggle("hide", k !== id));
 $("#shield button").onclick = () => sec.shield(false);
 
@@ -36,7 +36,7 @@ function setup() {
   <p class="s">${nq} QCM rédigés${nd ? ` · ${nd} questions de définitions` : ""}${nf ? ` · ${nf} défis à réponse libre` : ""}${ng ? " · questions générées sans limite" : ""}</p>
   ${DATA.errors.length ? `<div class="err">${DATA.errors.length} élément(s) invalide(s) ignoré(s) (détails dans la console).</div>` : ""}
   <div class="form"><label>Nombre de questions<select id="cnt">${COUNTS.map(c => `<option value="${c}"${c === 50 ? " selected" : ""}>${c === "all" ? "Toutes les questions disponibles" : c}</option>`).join("")}</select></label>
-  <label>Temps par question<select id="lim">${[10, 15, 20, 30].map(s => `<option value="${s}">${s} s</option>`).join("")}</select></label>
+  <label>Temps par question<select id="lim"><option value="5">5 s</option>${[10, 15, 20, 30].map(s => `<option value="${s}"${s === 10 ? " selected" : ""}>${s} s</option>`).join("")}<option value="difficulty">Selon le niveau (3 / 5 / 7 / 10 s)</option></select></label>
   <fieldset><legend>Niveaux</legend>${LEVELS.map(l => `<label class="chk"><input type="checkbox" name="lv" value="${l}" checked> ${LV[l]}</label>`).join("")}</fieldset>
   <fieldset><legend>Types de questions</legend><label class="chk"><input type="checkbox" id="gq" checked${nq + ng ? "" : " disabled"}> QCM</label>${nd ? '<label class="chk"><input type="checkbox" id="gd" checked> Définitions</label>' : ""}${nf ? '<label class="chk"><input type="checkbox" id="gf"> Défis à réponse libre (réponse à révéler)</label>' : ""}</fieldset>
   <label class="chk"><input type="checkbox" id="rnd" checked> Ordre aléatoire</label><label class="chk"><input type="checkbox" id="cc"> Mode concours (protections renforcées)</label>
@@ -44,7 +44,8 @@ function setup() {
   $("#back").onclick = menu;
   $("#go").onclick = () => {
     const levels = [...document.querySelectorAll("[name=lv]:checked")].map(x => x.value), c = $("#cnt").value;
-    const opts = { count: c === "all" ? "all" : +c, levels, groups: { qcm: $("#gq").checked, def: !!($("#gd") && $("#gd").checked), flash: !!($("#gf") && $("#gf").checked) }, random: $("#rnd").checked, limit: +$("#lim").value, concours: $("#cc").checked };
+    const timeMode = $("#lim").value === "difficulty" ? "difficulty" : "fixed";
+    const opts = { count: c === "all" ? "all" : +c, levels, groups: { qcm: $("#gq").checked, def: !!($("#gd") && $("#gd").checked), flash: !!($("#gf") && $("#gf").checked) }, random: $("#rnd").checked, timeMode, limit: timeMode === "fixed" ? +$("#lim").value : 10, concours: $("#cc").checked };
     const r = buildSession(DATA.questions, opts);
     if (!r.items.length) return alert("Aucune question ne correspond à ces filtres.");
     S = { cat: CAT.id, nom: CAT.nom, opts, items: r.items, i: 0, answers: [], warnings: r.warnings }; run();
@@ -68,11 +69,12 @@ function next() {
     return;
   }
   it.options.forEach((t, k) => { const b = document.createElement("button"); b.textContent = t; b.onclick = () => answer(k); o.append(b); });
-  timer.start(S.opts.limit * 1000);
+  currentLimit = timeLimitSeconds(S.opts, it) * 1000;
+  timer.start(currentLimit);
 }
 function answer(k) {
   if (lock) return; lock = true; timer.stop();
-  const it = S.items[S.i], fl = it.type === "flashcard", lim = S.opts.limit * 1000, left = fl ? 0 : timer.left(), ok = fl ? k === 1 : k === it.answer;
+  const it = S.items[S.i], fl = it.type === "flashcard", lim = currentLimit, left = fl ? 0 : timer.left(), ok = fl ? k === 1 : k === it.answer;
   S.answers.push({ id: it.id, type: it.type, niveau: it.niveau, sous_theme: it.sous_theme, enonce: it.enonce, code: it.code, ok, timeout: !fl && k < 0, chosen: fl || k < 0 ? null : it.options[k], correct: fl ? it.reponse : it.options[it.answer], explication: it.explication, points: points(ok, left, lim, fl), t: fl ? 0 : (lim - left) / 1000 });
   if (!fl) [...$("#o").children].forEach((e, j) => { e.disabled = true; if (j === k) e.classList.add("sel"); });
   S.i++; saveSession(S); setTimeout(next, fl ? 0 : k < 0 ? 900 : 450);   // la bonne réponse n'est jamais révélée pendant le quiz

@@ -1,11 +1,19 @@
 // Usage : node tools/test-sessions.mjs — teste des sessions de 20/50/100/500/1000/toutes questions sur chaque catégorie.
 import { readFileSync } from "fs";
-import { loadCategory, loadIndex } from "../js/questions.js";
-import { buildSession, COUNTS } from "../js/quiz.js";
+import { loadCategory, loadIndex, validateQuestion } from "../js/questions.js";
+import { buildSession, COUNTS, timeLimitSeconds } from "../js/quiz.js";
 import { GENERATORS } from "../js/generators.js";
 const fetcher = async u => ({ ok: true, json: async () => JSON.parse(readFileSync(new URL("../" + u, import.meta.url))) });
 const idx = await loadIndex("questions/", fetcher); let fails = 0;
 const check = (c, ok, msg) => { if (!ok) { fails++; console.log("✗", c, msg); } };
+for (const [niveau, secondes] of [["facile", 3], ["moyen", 5], ["intermediaire", 7], ["difficile", 10]]) {
+  check("chronomètre", timeLimitSeconds({ timeMode: "difficulty" }, { niveau }) === secondes, `${niveau} doit durer ${secondes} s`);
+}
+check("chronomètre", timeLimitSeconds({ timeMode: "fixed", limit: 5 }, { niveau: "difficile" }) === 5, "la durée fixe de 5 s doit être respectée");
+check("chronomètre", timeLimitSeconds({ limit: 15 }, { niveau: "moyen" }) === 15, "les anciennes sessions doivent conserver leur durée fixe");
+const mediumQuestion = { id: "test-moyen", categorie: "test", sous_theme: "test", niveau: "moyen", type: "theorique", enonce: "Test ?", options: ["a", "b", "c", "d", "e"], bonne_reponse: 0, explication: "test" };
+check("niveau", !validateQuestion(mediumQuestion, "test", { ids: new Set(), seen: new Set() }).length, "le niveau moyen doit être valide");
+check("niveau", buildSession([mediumQuestion], { count: 1, levels: ["moyen"], groups: { qcm: true, def: false, flash: false }, random: false }).items.length === 1, "le niveau moyen doit pouvoir être filtré");
 for (const cat of idx.categories) {
   const { questions, errors } = await loadCategory(cat, { fetcher, gens: Object.keys(GENERATORS) }); check(cat.id, !errors.length, errors[0]);
   const row = [];
