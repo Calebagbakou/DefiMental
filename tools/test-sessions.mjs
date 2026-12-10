@@ -1,6 +1,7 @@
 // Usage : node tools/test-sessions.mjs — teste des sessions de 20/50/100/500/1000/toutes questions sur chaque catégorie.
 import { readFileSync } from "fs";
 import { loadCategory, loadIndex, validateQuestion } from "../js/questions.js";
+import { loadAmaQuestions } from "../js/ama.js";
 import { buildSession, COUNTS, timeLimitSeconds } from "../js/quiz.js";
 import { GENERATORS } from "../js/generators.js";
 const fetcher = async u => ({ ok: true, json: async () => JSON.parse(readFileSync(new URL("../" + u, import.meta.url))) });
@@ -11,6 +12,13 @@ for (const [niveau, secondes] of [["facile", 3], ["moyen", 5], ["intermediaire",
 }
 check("chronomètre", timeLimitSeconds({ timeMode: "fixed", limit: 5 }, { niveau: "difficile" }) === 5, "la durée fixe de 5 s doit être respectée");
 check("chronomètre", timeLimitSeconds({ limit: 15 }, { niveau: "moyen" }) === 15, "les anciennes sessions doivent conserver leur durée fixe");
+check("chronomètre AMA", timeLimitSeconds({ limit: 15 }, { niveau: "moyen", chrono: 4 }) === 4, "le chrono de la question doit primer sur la durée configurée");
+const ama = await loadAmaQuestions("ama/", fetcher);
+check("AMA", ama.errors.length === 0, ama.errors[0] || "les banques AMA doivent être valides");
+check("AMA", ama.questions.length === 500, `${ama.questions.length} questions chargées au lieu de 500`);
+check("AMA", new Set(ama.questions.map(q => q.categorie)).size === 7, "les sept thèmes AMA doivent être disponibles");
+const amaSession = buildSession(ama.questions.filter(q => q.categorie === "Statistiques"), { count: "all", random: false });
+check("AMA", amaSession.items.length === 60 && amaSession.items.every(q => Number.isFinite(q.chrono)), "le thème Statistiques doit charger ses questions avec leur chrono");
 const mediumQuestion = { id: "test-moyen", categorie: "test", sous_theme: "test", niveau: "moyen", type: "theorique", enonce: "Test ?", options: ["a", "b", "c", "d", "e"], bonne_reponse: 0, explication: "test" };
 check("niveau", !validateQuestion(mediumQuestion, "test", { ids: new Set(), seen: new Set() }).length, "le niveau moyen doit être valide");
 check("niveau", buildSession([mediumQuestion], { count: 1, levels: ["moyen"], groups: { qcm: true, def: false, flash: false }, random: false }).items.length === 1, "le niveau moyen doit pouvoir être filtré");

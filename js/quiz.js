@@ -5,9 +5,9 @@ export const COUNTS = [20, 50, 100, 200, 500, 1000, "all"];
 const LEVEL_SECONDS = { facile: 3, moyen: 5, intermediaire: 7, difficile: 10 };
 export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const code = q => Array.isArray(q.code) ? q.code.join("\n") : q.code || "";
-const base = q => ({ id: q.id, niveau: q.niveau, sous_theme: q.sous_theme, type: q.type });
+const base = q => ({ id: q.id, niveau: q.niveau, sous_theme: q.sous_theme, type: q.type, chrono: q.chrono });
 export const points = (ok, left, limit, free) => ok ? 100 + (free ? 0 : Math.round(left / limit * 100)) : 0;
-export const timeLimitSeconds = (opts, question) => opts.timeMode === "difficulty" ? LEVEL_SECONDS[question.niveau] : opts.limit;
+export const timeLimitSeconds = (opts, question) => Number.isFinite(question.chrono) ? question.chrono : opts.timeMode === "difficulty" ? LEVEL_SECONDS[question.niveau] : opts.limit;
 
 function qcm(q, rnd) {
   let o = q.options.map((t, i) => ({ t, ok: i === q.bonne_reponse }));
