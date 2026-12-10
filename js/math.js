@@ -6,6 +6,7 @@ const SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁽⁾ˣᵐⁿ";
 const SUBSCRIPTS = "₀₁₂₃₄₅₆₇₈₉₊₋ₙ";
 const MATH_EXPR = /[A-Za-z0-9πΔ∞√∫|()[\]{}.,;:'′⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉₊₋⁺⁻ˣᵐⁿ]+(?:\s*[+−\-×*/=<>≤≥⇔∩∪]\s*[A-Za-z0-9πΔ∞√∫|()[\]{}.,;:'′⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉₊₋⁺⁻ˣᵐⁿ]+)+/g;
 let mathQueue = Promise.resolve();
+const mathVersions = new WeakMap();
 
 function plainMath(text) {
   return esc(text)
@@ -32,8 +33,8 @@ function renderSystem(text, useTex) {
   const match = text.match(/^(.*?\b(?:système|systeme))\s+(.+?)\s+et\s+(.+?)\s+(est|sont)\s*:?\s*$/is);
   if (!match) return null;
   const [, lead, first, second, ending] = match;
-  if (useTex) return `<div class="math-question"><div>${esc(lead)}</div><div class="math-display">\\[\\begin{cases}${texMath(first)}\\\\${texMath(second)}\\end{cases}\\]</div><div>${esc(ending)} :</div></div>`;
-  return `<div class="math-question"><div>${esc(lead)}</div><div class="math-system"><span class="math-brace" aria-hidden="true">{</span><span class="math-lines"><span>${plainMath(first)}</span><span>${plainMath(second)}</span></span></div><div>${esc(ending)} :</div></div>`;
+  if (useTex) return `<span class="math-content"><span class="math-question"><span>${esc(lead)}</span><span class="math-display">\\[\\begin{cases}${texMath(first)}\\\\${texMath(second)}\\end{cases}\\]</span><span>${esc(ending)} :</span></span>`;
+  return `<span class="math-content"><span class="math-question"><span>${esc(lead)}</span><span class="math-system"><span class="math-brace" aria-hidden="true">{</span><span class="math-lines"><span>${plainMath(first)}</span><span>${plainMath(second)}</span></span></span><span>${esc(ending)} :</span></span></span>`;
 }
 
 export function formatMathText(value, useTex = Boolean(globalThis.MathJax?.typesetPromise)) {
@@ -54,13 +55,29 @@ export function formatMathText(value, useTex = Boolean(globalThis.MathJax?.types
   const escaped = esc(isolated)
     .replace(new RegExp(`[${SUPERSCRIPTS}]+`, "g"), run => `<sup>${[...run].map(c => SUPER[c]).join("")}</sup>`)
     .replace(new RegExp(`[${SUBSCRIPTS}]+`, "g"), run => `<sub>${[...run].map(c => SUB[c]).join("")}</sub>`);
-  return escaped.replace(/\u0000(\d+)\u0000/g, (_, index) => matches[Number(index)]);
+  return `<span class="math-content">${escaped.replace(/\u0000(\d+)\u0000/g, (_, index) => matches[Number(index)])}</span>`;
 }
 
 export function typesetMath(element) {
   const mathJax = globalThis.MathJax;
   if (!mathJax?.typesetPromise) return;
-  mathQueue = mathQueue.then(() => mathJax.typesetPromise([element])).catch(error => {
+  const version = mathVersions.get(element) || 0;
+  mathQueue = mathQueue.then(() => {
+    if ((mathVersions.get(element) || 0) !== version) return;
+    mathJax.typesetClear?.([element]);
+    return mathJax.typesetPromise([element]);
+  }).catch(error => {
     console.error("Impossible de mettre en forme les expressions mathématiques.", error);
   });
+}
+
+export function clearMath(element) {
+  mathVersions.set(element, (mathVersions.get(element) || 0) + 1);
+  const mathJax = globalThis.MathJax;
+  if (!mathJax?.typesetClear) return;
+  try {
+    mathJax.typesetClear([element]);
+  } catch (error) {
+    console.error("Impossible de nettoyer les expressions mathématiques.", error);
+  }
 }

@@ -1,11 +1,11 @@
 import { loadIndex, loadCategory, isQcm, LEVELS } from "./questions.js";
 import { loadAmaQuestions } from "./ama.js";
-import { formatMathText, typesetMath } from "./math.js";
+import { clearMath, formatMathText, typesetMath } from "./math.js";
 import { buildSession, COUNTS, points, timeLimitSeconds } from "./quiz.js";
 import { GENERATORS } from "./generators.js";
 import { Timer } from "./timer.js";
 import { Security } from "./security.js";
-import { renderResults, esc, fmt } from "./results.js";
+import { renderResults, esc } from "./results.js";
 import { saveSession, loadSession, clearSession, recordResult, history } from "./storage.js";
 
 const $ = s => document.querySelector(s), LV = { facile: "Facile", moyen: "Moyen", intermediaire: "Intermédiaire", difficile: "Difficile" }, AMA_ID = "ama-revision";
@@ -77,12 +77,13 @@ function run() {
 function next() {
   if (S.i >= S.items.length) return finish();
   const it = S.items[S.i], o = $("#o"), fl = it.type === "flashcard"; lock = false;
+  clearMath($("#q")); clearMath(o);
   $("#n").textContent = `${S.i + 1} / ${S.items.length}`; $("#c").textContent = S.nom + " · " + LV[it.niveau];
   $("#q").innerHTML = formatMathText(it.enonce); $("#code").textContent = it.code || ""; $("#code").classList.toggle("hide", !it.code);
   $(".tb").classList.toggle("hide", fl); $("#t").classList.toggle("hide", fl); o.innerHTML = "";
   if (fl) {
     o.innerHTML = '<button class="b" id="rv">Voir la réponse</button>';
-    $("#rv").onclick = () => { o.innerHTML = `<div class="rep">${fmt(it.reponse)}</div><button class="b" id="yes">Je savais</button><button class="b g" id="no">À revoir</button>`; $("#yes").onclick = () => answer(1); $("#no").onclick = () => answer(0); };
+    $("#rv").onclick = () => { o.innerHTML = `<div class="rep">${formatMathText(it.reponse)}</div><button class="b" id="yes">Je savais</button><button class="b g" id="no">À revoir</button>`; typesetMath(o); $("#yes").onclick = () => answer(1); $("#no").onclick = () => answer(0); };
     return;
   }
   it.options.forEach((t, k) => { const b = document.createElement("button"); b.innerHTML = formatMathText(t); b.onclick = () => answer(k); o.append(b); });
@@ -101,7 +102,7 @@ function finish() {
   timer.stop(); const total = S.answers.reduce((s, a) => s + a.points, 0);
   recordResult(S.cat, { points: total, ok: S.answers.filter(a => a.ok).length, n: S.answers.length, date: new Date().toISOString() });
   clearSession(); show("e");
-  renderResults(S, sec, $("#e"), { formatMath: formatMathText, typeset: typesetMath, onReplay: () => { sec.stop(); if (S.cat === AMA_ID) AMA_THEME = S.opts.amaTheme || "global"; openCat(S.cat); }, onMenu: () => { sec.stop(); menu(); } });
+  renderResults(S, sec, $("#e"), { clearMath, formatMath: formatMathText, typeset: typesetMath, onReplay: () => { sec.stop(); if (S.cat === AMA_ID) AMA_THEME = S.opts.amaTheme || "global"; openCat(S.cat); }, onMenu: () => { sec.stop(); menu(); } });
   scrollTo(0, 0);
 }
 main();
