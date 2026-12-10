@@ -44,7 +44,7 @@ function setup() {
   $("#s").innerHTML = `<button class="b g" id="back">← Thèmes</button><h1>${esc(CAT.nom)}</h1>
   <p class="s">${nq} QCM rédigés${nd ? ` · ${nd} questions de définitions` : ""}${nf ? ` · ${nf} défis à réponse libre` : ""}${ng ? " · questions générées sans limite" : ""}</p>
   ${DATA.errors.length ? `<div class="err">${DATA.errors.length} élément(s) invalide(s) ignoré(s) (détails dans la console).</div>` : ""}
-  <div class="form">${CAT.id === AMA_ID ? `<label>Thème<select id="amaTheme"><option value="global">Révision globale</option>${[...new Set(q.map(x => x.categorie))].map(topic => `<option value="${esc(topic)}">${esc(topic)}</option>`).join("")}</select></label><p class="mut">Chrono imposé par question, selon la banque AMA.</p>` : ""}
+  <div class="form">${CAT.id === AMA_ID ? `<label>Thème<select id="amaTheme"><option value="global">Révision globale</option>${[...new Set(q.map(x => x.categorie))].map(topic => `<option value="${esc(topic)}">${esc(topic)}</option>`).join("")}</select></label><label>Secondes à ajouter au chrono de base<select id="amaExtra">${Array.from({ length: 10 }, (_, i) => i + 1).map(s => `<option value="${s}"${s === 3 ? " selected" : ""}>+${s} s</option>`).join("")}</select></label><p class="mut">Le temps de chaque question est son chrono de base, augmenté de cette durée.</p>` : ""}
   <label>Nombre de questions<select id="cnt">${COUNTS.map(c => `<option value="${c}"${c === 50 ? " selected" : ""}>${c === "all" ? "Toutes les questions disponibles" : c}</option>`).join("")}</select></label>
   ${CAT.id === AMA_ID ? "" : `<label>Temps par question<select id="lim"><option value="5">5 s</option>${[10, 15, 20, 30].map(s => `<option value="${s}"${s === 10 ? " selected" : ""}>${s} s</option>`).join("")}<option value="difficulty">Selon le niveau (3 / 5 / 7 / 10 s)</option></select></label>`}
   <fieldset><legend>Niveaux</legend>${LEVELS.map(l => `<label class="chk"><input type="checkbox" name="lv" value="${l}" checked> ${LV[l]}</label>`).join("")}</fieldset>
@@ -59,7 +59,7 @@ function setup() {
     if (amaTheme) AMA_THEME = amaTheme;
     const timeMode = CAT.id === AMA_ID ? "question" : $("#lim").value === "difficulty" ? "difficulty" : "fixed";
     const opts = { count: c === "all" ? "all" : +c, levels, groups: { qcm: $("#gq").checked, def: !!($("#gd") && $("#gd").checked), flash: !!($("#gf") && $("#gf").checked) }, random: $("#rnd").checked, timeMode, limit: timeMode === "fixed" ? +$("#lim").value : 10, concours: $("#cc").checked };
-    if (amaTheme) opts.amaTheme = amaTheme;
+    if (amaTheme) { opts.amaTheme = amaTheme; opts.extraSeconds = +$("#amaExtra").value; }
     const pool = amaTheme && amaTheme !== "global" ? DATA.questions.filter(x => x.categorie === amaTheme) : DATA.questions;
     const r = buildSession(pool, opts);
     if (!r.items.length) return alert("Aucune question ne correspond à ces filtres.");

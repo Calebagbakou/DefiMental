@@ -12,7 +12,10 @@ for (const [niveau, secondes] of [["facile", 3], ["moyen", 5], ["intermediaire",
 }
 check("chronomètre", timeLimitSeconds({ timeMode: "fixed", limit: 5 }, { niveau: "difficile" }) === 5, "la durée fixe de 5 s doit être respectée");
 check("chronomètre", timeLimitSeconds({ limit: 15 }, { niveau: "moyen" }) === 15, "les anciennes sessions doivent conserver leur durée fixe");
-check("chronomètre AMA", timeLimitSeconds({ limit: 15 }, { niveau: "moyen", chrono: 4 }) === 4, "le chrono de la question doit primer sur la durée configurée");
+check("chronomètre AMA", timeLimitSeconds({ limit: 15 }, { niveau: "moyen", chrono: 4 }) === 4, "le chrono de base doit être utilisé sans durée supplémentaire configurée");
+check("chronomètre AMA", timeLimitSeconds({ extraSeconds: 3 }, { niveau: "moyen", chrono: 4 }) === 7, "la durée supplémentaire choisie doit s'ajouter au chrono de base");
+check("chronomètre AMA", timeLimitSeconds({ extraSeconds: 1 }, { niveau: "moyen", chrono: 4 }) === 5 && timeLimitSeconds({ extraSeconds: 10 }, { niveau: "moyen", chrono: 4 }) === 14, "les valeurs supplémentaires de 1 à 10 s doivent être acceptées");
+check("chronomètre AMA", timeLimitSeconds({ extraSeconds: 11 }, { niveau: "moyen", chrono: 4 }) === 4, "une durée supplémentaire hors limites ne doit pas être appliquée");
 const ama = await loadAmaQuestions("ama/", fetcher);
 check("AMA", ama.errors.length === 0, ama.errors[0] || "les banques AMA doivent être valides");
 check("AMA", ama.questions.length === 500, `${ama.questions.length} questions chargées au lieu de 500`);

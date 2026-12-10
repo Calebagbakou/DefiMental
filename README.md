@@ -56,7 +56,7 @@ Autres types de banque :
 Une catégorie peut avoir plusieurs fichiers (ex. `linux.json` + `linux-defis.json`) : ils sont fusionnés et validés ensemble.
 
 ## AMA - Révision
-La catégorie spéciale `AMA - Révision` utilise les banques JSON du dossier `ama/`. Elle propose une révision globale ou un des sept thèmes disponibles. Chaque question conserve son champ `chrono`, utilisé comme durée imposée en secondes.
+La catégorie spéciale `AMA - Révision` utilise les banques JSON du dossier `ama/`. Elle propose une révision globale ou un des sept thèmes disponibles. Chaque question conserve son champ `chrono`, utilisé comme durée de base en secondes ; la session permet d'y ajouter de 1 à 10 secondes (3 secondes par défaut).
 
 ## Sessions
 Nombre de questions (20, 50, 100, 200, 500, 1000, toutes), niveaux, types, durée (fixe ou selon le niveau : 3 s facile, 5 s moyen, 7 s intermédiaire, 10 s difficile) et ordre aléatoire sont indépendants de la taille de la banque. Aucune question n'apparaît deux fois ; si la banque est trop petite, la session est raccourcie avec un message. Ordre de priorité quand toutes les sources sont cochées : QCM rédigés → questions générées → définitions → défis libres. Le mode « Toutes » plafonne les questions générées à 100. La session en cours est sauvegardée à chaque réponse (« Reprendre »). Pendant le quiz, la bonne réponse n'est jamais révélée ; les corrections et explications sont dans « À revoir ».

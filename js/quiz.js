@@ -7,7 +7,9 @@ export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--)
 const code = q => Array.isArray(q.code) ? q.code.join("\n") : q.code || "";
 const base = q => ({ id: q.id, niveau: q.niveau, sous_theme: q.sous_theme, type: q.type, chrono: q.chrono });
 export const points = (ok, left, limit, free) => ok ? 100 + (free ? 0 : Math.round(left / limit * 100)) : 0;
-export const timeLimitSeconds = (opts, question) => Number.isFinite(question.chrono) ? question.chrono : opts.timeMode === "difficulty" ? LEVEL_SECONDS[question.niveau] : opts.limit;
+export const timeLimitSeconds = (opts, question) => Number.isFinite(question.chrono)
+  ? question.chrono + (Number.isInteger(opts.extraSeconds) && opts.extraSeconds >= 1 && opts.extraSeconds <= 10 ? opts.extraSeconds : 0)
+  : opts.timeMode === "difficulty" ? LEVEL_SECONDS[question.niveau] : opts.limit;
 
 function qcm(q, rnd) {
   let o = q.options.map((t, i) => ({ t, ok: i === q.bonne_reponse }));
